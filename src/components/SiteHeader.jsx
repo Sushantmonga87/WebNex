@@ -98,8 +98,8 @@ export default function SiteHeader() {
             <div className={"logo"}>
               <a href={"/"} className={"site-brand"}>
                 <picture className={"site-brand-mark"}>
-                  <source media={"(max-width: 767.98px)"} srcSet={"images/Bold%20Orange%20Loop%20Logo.webp"} />
-                  <img src={"images/Bold%20White%20Loop%20Logo%20on%20Black.webp"} alt={""} />
+                  <source media={"(max-width: 767.98px)"} srcSet={"images/Orangelogo.webp"} />
+                  <img src={"images/Whitelogo.webp"} alt={""} />
                 </picture>
                 <span className={"site-brand-name"}>WebNex</span>
               </a>
@@ -169,7 +169,7 @@ export default function SiteHeader() {
           {" "}
           <div className={"nav-logo"}>
             <a href={"/"} className={"site-brand"}>
-              <img className={"site-brand-mark"} src={"images/Bold%20White%20Loop%20Logo%20on%20Black.webp"} alt={""} />
+              <img className={"site-brand-mark"} src={"images/Whitelogo.webp"} alt={""} />
               <span className={"site-brand-name"}>WebNex</span>
             </a>
           </div>
@@ -316,7 +316,7 @@ export default function SiteHeader() {
           <div className={"logo"}>
             {" "}
             <a href={"/"} className={"site-brand"} title={""}>
-              <img className={"site-brand-mark"} src={"images/Bold%20Orange%20Loop%20Logo.webp"} alt={""} />
+              <img className={"site-brand-mark"} src={"images/Orangelogo.webp"} alt={""} />
               <span className={"site-brand-name"}>WebNex</span>
             </a>
             {" "}
