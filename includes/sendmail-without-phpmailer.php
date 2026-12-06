@@ -2,7 +2,7 @@
 
 if( $_SERVER['REQUEST_METHOD'] == 'POST' ) {
   // Multiple recipients
-  $to = 'ismailcseku@gmail.com';
+  $to = 'work.webnex@gmail.com';
 
 
   $name = $_POST['form_name'];

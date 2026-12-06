@@ -33,7 +33,7 @@ if( $_SERVER['REQUEST_METHOD'] == 'POST' ) {
         $subject = isset($subject) ? $subject : 'New Message | Appointment Form';
 
 
-        $toemail = 'spam.thememascot@gmail.com'; // Your Email Address
+        $toemail = 'work.webnex@gmail.com'; // Your Email Address
         $toname = 'ThemeMascot'; // Your Name
 
         if( $botcheck == '' ) {

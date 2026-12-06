@@ -1,4 +1,5 @@
 import SiteHeader from "../components/SiteHeader.jsx";
+import SiteFooter from "../components/SiteFooter.jsx";
 
 export const pageTitle = "WebNex - Web Development & Digital Marketing | Home Page 04 Single";
 export const pageDirection = "ltr";
@@ -1517,11 +1518,11 @@ export default function PageIndex4Singe() {
                     {"Have any question?"}
                   </h6>
                   {" "}
-                  <a href={"tel:980089850"}>
+                  <a href={"tel:9206226635"}>
                     <span>
                       {"Free"}
                     </span>
-                    {" +92 (020)-9850"}
+                    {" 9206226635"}
                   </a>
                   {" "}
                 </div>
@@ -1542,8 +1543,8 @@ export default function PageIndex4Singe() {
                     {"Write email"}
                   </h6>
                   {" "}
-                  <a href={"mailto:needhelp@company.com"}>
-                    {"needhelp@kodesolution.com"}
+                  <a href={"mailto:work.webnex@gmail.com"}>
+                    {"work.webnex@gmail.com"}
                   </a>
                   {" "}
                 </div>
@@ -1565,7 +1566,7 @@ export default function PageIndex4Singe() {
                   </h6>
                   {" "}
                   <span>
-                    {"66 broklyn golden street. New York"}
+                    {"Sector 127, Mohali, India"}
                   </span>
                   {" "}
                 </div>
@@ -1590,7 +1591,7 @@ export default function PageIndex4Singe() {
     {" "}
     <div className={"goole-iframe"}>
       {" "}
-      <iframe src={"https://maps.google.com/maps?width=100%25&height=600&hl=en&q=1%20Grafton%20Street,%20Dublin,%20Ireland+(My%20Business%20Name)&t=&z=14&ie=UTF8&iwloc=B&output=embed"}>
+      <iframe src={"https://maps.google.com/maps?width=100%25&height=600&hl=en&q=Sector%20127%2C%20Mohali%2C%20India&t=&z=14&ie=UTF8&iwloc=B&output=embed"}>
         {" "}
       </iframe>
       {" "}
@@ -1603,19 +1604,19 @@ export default function PageIndex4Singe() {
         <div className={"content-box"}>
           {" "}
           <div className={"text"}>
-            {"66 Road Broklyn Street, 600 New York, USA"}
+            {"Sector 127, Mohali, India"}
           </div>
           {" "}
           <ul className={"content-list"}>
             {" "}
             <li>
               <i className={"fa-solid fa-envelope"}></i>
-              {"needhelp@company.com"}
+              {"work.webnex@gmail.com"}
             </li>
             {" "}
             <li>
               <i className={"fa-solid fa-phone"}></i>
-              {"+92 (666) 888 0000"}
+              {"9206226635"}
             </li>
             {" "}
           </ul>
@@ -1725,224 +1726,7 @@ export default function PageIndex4Singe() {
   {" "}
   {" "}
   {" "}
-  <footer className={"main-footer footer-style-three"}>
-    {" "}
-    {" "}
-    <div className={"widgets-section"}>
-      {" "}
-      <div className={"auto-container"}>
-        {" "}
-        <div className={"row"}>
-          {" "}
-          {" "}
-          <div className={"footer-column col-lg-3 col-md-6 col-sm-12"}>
-            {" "}
-            <div className={"footer-widget about-widget"}>
-              {" "}
-              <div className={"widget-content"}>
-                {" "}
-                <div className={"logo"}>
-                  <img src={"images/webnex-logo.svg"} alt={""} />
-                </div>
-                {" "}
-                <div className={"text"}>
-                  {"We create clear, reliable digital experiences for businesses ready to grow."}
-                </div>
-                {" "}
-                <ul className={"social-icon-two"}>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      <i className={"fab fa-facebook-f"}></i>
-                    </a>
-                  </li>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      <i className={"fab fa-twitter"}></i>
-                    </a>
-                  </li>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      <i className={"fab fa-instagram"}></i>
-                    </a>
-                  </li>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      <i className={"fab fa-pinterest-p"}></i>
-                    </a>
-                  </li>
-                  {" "}
-                </ul>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          {" "}
-          <div className={"footer-column col-lg-2 col-md-6 col-sm-12 mb-0"}>
-            {" "}
-            <div className={"footer-widget links-widget"}>
-              {" "}
-              <h4 className={"widget-title"}>
-                {"explore"}
-              </h4>
-              {" "}
-              <div className={"widget-content"}>
-                {" "}
-                <ul className={"user-links"}>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      {"About"}
-                    </a>
-                  </li>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      {"Meet our team"}
-                    </a>
-                  </li>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      {"Case stories"}
-                    </a>
-                  </li>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      {"Latest news"}
-                    </a>
-                  </li>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      {"Contact"}
-                    </a>
-                  </li>
-                  {" "}
-                </ul>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          {" "}
-          <div className={"footer-column col-lg-3 col-md-6 col-sm-12 mb-0"}>
-            {" "}
-            <div className={"footer-widget contact-widget"}>
-              {" "}
-              <h4 className={"widget-title"}>
-                {"Contact"}
-              </h4>
-              {" "}
-              <div className={"widget-content"}>
-                {" "}
-                <div className={"text"}>
-                  {"66 Road broklyn street new"}
-                  <br />
-                  {"york. United states of"}
-                  <br />
-                  {"america"}
-                </div>
-                {" "}
-                <ul className={"contact-info"}>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      {"92 666 888 0000"}
-                    </a>
-                  </li>
-                  {" "}
-                  <li>
-                    <a href={"#"}>
-                      {"needhelp@company.com"}
-                    </a>
-                  </li>
-                  {" "}
-                </ul>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          {" "}
-          <div className={"footer-column col-lg-4 col-md-6 col-sm-12"}>
-            {" "}
-            <div className={"footer-widget newsletter-widget"}>
-              {" "}
-              <div className={"sec-title"}>
-                {" "}
-                <h4 className={"widget-title"}>
-                  {"Sign up for newsletter"}
-                </h4>
-                {" "}
-              </div>
-              {" "}
-              <div className={"subscribe-form"}>
-                {" "}
-                <form method={"post"} action={"#"}>
-                  {" "}
-                  <div className={"form-group"}>
-                    {" "}
-                    <input type={"email"} name={"email"} className={"email"} defaultValue={""} placeholder={" Email Address"} required={true} />
-                    {" "}
-                    <button type={"submit"}>
-                      <i className={"icon fa fa-paper-plane"}></i>
-                    </button>
-                    {" "}
-                  </div>
-                  {" "}
-                </form>
-                {" "}
-              </div>
-              {" "}
-              <div className={"text"}>
-                <i className={"fa-regular fa-circle-check"}></i>
-                {"I agree to all terms and policies"}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-        </div>
-        {" "}
-      </div>
-      {" "}
-    </div>
-    {" "}
-    {" "}
-    <div className={"footer-bottom"}>
-      {" "}
-      <div className={"auto-container"}>
-        {" "}
-        <div className={"inner-container"}>
-          {" "}
-          <div className={"copyright-text"}>
-            {"© Copyright 2023 by company.com"}
-          </div>
-          {" "}
-          <div className={"scroll-to-top scroll-to-target arrow-btn"} data-target={"html"}>
-            <i className={"fa-sharp fa-solid fa-arrow-up"}></i>
-          </div>
-          {" "}
-        </div>
-        {" "}
-      </div>
-      {" "}
-    </div>
-    {" "}
-  </footer>
+  <SiteFooter />
   {" "}
   {" "}
 </div>

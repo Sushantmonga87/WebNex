@@ -32,7 +32,7 @@ if( $_SERVER['REQUEST_METHOD'] == 'POST' ) {
 
         $botcheck = $_POST['form_botcheck'];
 
-        $toemail = 'spam.thememascot@gmail.com'; // Your Email Address
+        $toemail = 'work.webnex@gmail.com'; // Your Email Address
         $toname = 'ThemeMascot';                // Receiver Name
 
         if( $botcheck == '' ) {

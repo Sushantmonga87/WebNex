@@ -2,6 +2,12 @@
   min-height: 100vh;
 }
 
+.legacy-page .clients-section,
+.legacy-page .clients-section-two,
+.legacy-page .clients-section-five {
+  display: none !important;
+}
+
 .legacy-loading {
   display: grid;
   min-height: 100vh;
@@ -18,4 +24,196 @@
   color: #fff;
   background: #8c241d;
   font: 14px/1.5 sans-serif;
+}
+
+.about-team-section .team-block-three .image-box .image img {
+  aspect-ratio: 370 / 450;
+  object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+  .about-team-section .team-block-three .social-links {
+    opacity: 1;
+    visibility: visible;
+    bottom: 20px;
+  }
+}
+
+.legacy-page .footer-style-three .footer-bottom .inner-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  direction: ltr;
+}
+
+.legacy-page .footer-style-three .footer-bottom .inner-container .copyright-text {
+  margin: 0;
+  text-align: left;
+}
+
+.legacy-page .footer-style-three .about-widget .logo .footer-site-brand .site-brand-mark {
+  width: auto;
+  height: 38px;
+}
+
+.legacy-page .footer-style-three .footer-bottom {
+  background-color: rgba(30, 30, 30, 0.8);
+}
+
+.legacy-page .footer-style-three .footer-bottom::before {
+  display: none;
+}
+
+.legacy-page .footer-style-three .footer-bottom .inner-container {
+  background-color: transparent;
+}
+
+.legacy-page .footer-style-three .contact-widget .widget-content .text {
+  margin-bottom: 12px;
+}
+
+.legacy-page .footer-style-three .contact-widget .contact-info li {
+  margin-bottom: 12px;
+}
+
+.legacy-page .footer-style-three .contact-widget .contact-info li:last-child {
+  margin-bottom: 0;
+}
+
+.legacy-page .footer-style-three .contact-widget .footer-contact-icon {
+  display: inline-block;
+  width: 20px;
+  margin-right: 6px;
+  color: var(--theme-color1);
+}
+
+.legal-policy-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 24px;
+  color: #b3abab;
+  font-family: var(--title-font2);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.legal-policy-links a {
+  color: inherit;
+  transition: color 300ms ease;
+}
+
+.legal-policy-links a:hover {
+  color: var(--theme-color1);
+}
+
+.back-to-top-button {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 9999;
+  display: grid;
+  width: 54px;
+  height: 54px;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--theme-color1);
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 200ms ease, transform 200ms ease;
+}
+
+.back-to-top-button:hover {
+  transform: translateY(-2px);
+  background-color: #000;
+  color: #fff;
+}
+
+.back-to-top-button:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
+
+.mobile-menu-visible .back-to-top-button {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.legal-document-title {
+  margin-top: 158px;
+  padding: 80px 0;
+  background-color: #f5f5f5;
+}
+
+.legal-document-title h1 {
+  margin: 0;
+  color: var(--theme-color-dark);
+  font-size: 64px;
+  line-height: 1.15;
+}
+
+.legal-document-body {
+  max-width: 960px;
+  padding-top: 64px;
+  padding-bottom: 80px;
+}
+
+.legal-document-body section + section {
+  margin-top: 32px;
+}
+
+.legal-document-body h2 {
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+.legal-document-body p {
+  margin-bottom: 12px;
+  line-height: 1.75;
+}
+
+@media (max-width: 991.98px) {
+  .legal-document-title {
+    margin-top: 0;
+  }
+
+  .legal-document-title h1 {
+    font-size: clamp(32px, 8vw, 42px);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .legacy-page .footer-style-three .footer-bottom .inner-container {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 0;
+    padding-right: 70px;
+  }
+
+  .legacy-page .footer-style-three .footer-bottom .inner-container .legal-policy-links {
+    align-self: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .back-to-top-button {
+    right: 16px;
+    bottom: 16px;
+    width: 48px;
+    height: 48px;
+  }
+
+  .legal-document-title {
+    padding: 56px 0;
+  }
+
+  .legal-document-body {
+    padding-top: 40px;
+    padding-bottom: 56px;
+  }
 }

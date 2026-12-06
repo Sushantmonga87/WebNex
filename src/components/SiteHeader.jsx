@@ -17,12 +17,12 @@ export default function SiteHeader() {
               {" "}
               <li>
                 <i className={"fa fa-envelope"}></i>
-                {"needhelp@company.com"}
+                {"work.webnex@gmail.com"}
               </li>
               {" "}
               <li>
                 <i className={"fa fa-location"}></i>
-                {"88 Broklyn Golden Street. New York"}
+                {"Sector 127, Mohali, India"}
               </li>
               {" "}
             </ul>
@@ -30,28 +30,6 @@ export default function SiteHeader() {
           </div>
           {" "}
           <div className={"top-right"}>
-            {" "}
-            <ul className={"social-links"}>
-              {" "}
-              <li>
-                <a href={"#"} title={""}>
-                  {"Login"}
-                </a>
-              </li>
-              {" "}
-              <li>
-                <a href={"#"} title={""}>
-                  {"Faq’s"}
-                </a>
-              </li>
-              {" "}
-              <li>
-                <a href={"#"} title={""}>
-                  {"Contact"}
-                </a>
-              </li>
-              {" "}
-            </ul>
             {" "}
             <ul className={"social-list-one"}>
               {" "}
@@ -201,8 +179,8 @@ export default function SiteHeader() {
                 {"Call Now"}
               </span>
               {" "}
-              <a href={"tel:+92880098670"}>
-                {"+92 (8800) - 98670"}
+              <a href={"tel:9206226635"}>
+                {"9206226635"}
               </a>
               {" "}
             </div>
@@ -220,8 +198,8 @@ export default function SiteHeader() {
                 {"Send Email"}
               </span>
               {" "}
-              <a href={"mailto:help@company.com"}>
-                {"help@company.com"}
+              <a href={"mailto:work.webnex@gmail.com"}>
+                {"work.webnex@gmail.com"}
               </a>
               {" "}
             </div>

@@ -55,7 +55,7 @@ if( isset( $_POST['submit'] ) ) {
 
                 $botcheck = $_POST['form_botcheck'];
 
-                $toemail = 'spam.thememascot@gmail.com'; // Your Email Address
+                $toemail = 'work.webnex@gmail.com'; // Your Email Address
                 $toname = 'ThemeMascot'; // Your Name
 
                 if( $botcheck == '' ) {
