@@ -1,0 +1,144 @@
+/*** 
+
+====================================================================
+		pricing Section
+====================================================================
+
+***/
+
+.pricing-section{
+    position: relative;
+    padding: 120px 0 90px;
+    .sec-title-three{
+        h2{
+            color: var(--theme-color-dark);
+        }
+    }
+}
+
+// pricing-block
+.pricing-block{
+    margin-bottom: 30px;
+    .inner-box{
+        border: 1px solid #e2e2e2;
+        &:hover{
+            .upper-box{
+                .title{
+                    color: var(--theme-color-light);
+                    z-index: 99;
+                }
+                .text{
+                    color: var(--theme-color-light);
+                    z-index: 99;
+                }
+                &::after{
+                    height: 100%;
+                }
+            }
+        }
+        .upper-box{
+            position: relative;
+            border-bottom: 1px solid #e2e2e2;
+            padding: 24px 37px 18px;
+            transition: all 0.3s ease;
+            z-index: 99;
+            &::after{
+                @include overlay;
+                background-color: var(--theme-color1);
+                height: 0;
+                transition: all 300ms linear;
+                content: "";
+            }
+            &::before{
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-image: url(../images/resource/wave.png);
+                z-index: 99;
+            }
+            .title{
+                font-weight: 600;
+                margin-bottom: 4px;
+            }
+            .text{
+                position: relative;
+            }
+        }
+        .image-box{
+            position: relative;
+            .title{
+                position: absolute;
+                top: 0;
+                left: 0;
+                font-size: 50px;
+                font-weight: 600;
+                background-color: var(--theme-color-light);
+                color: var(--theme-color1);
+                font-family: var(--title-font2);
+                padding: 0 48px 5px;
+                small{
+                    font-size: 18px;
+                }
+                span{
+                    font-size: 30px;
+                    color: var(--theme-color-dark);
+                    position: relative;
+                    top: -4px;
+                }
+            }
+            .image{
+                img{
+                    width: 100%;
+                }
+            }
+        }
+        .pricing-list{
+            padding: 21px 40px 39px;
+            @include media-breakpoint-down(sm){
+                padding: 21px 24px 39px;
+            }
+            .price{
+                padding-bottom: 21px;
+                li{
+                    position: relative;
+                    color: #878c8f;
+                    border-bottom: 1px solid #e8eaed;
+                    padding: 12px 0 12px 43px;
+                    &:last-child{
+                        border-bottom: 0;
+                        border-bottom: 0;
+                    }
+                    i{
+                        position: absolute;
+                        top: 12px;
+                        left: 0;
+                        color: var(--theme-color1);
+                    }
+                }
+            }
+            .price-btn{
+                background-color: var(--theme-color1);
+                color: var(--theme-color-light);
+                width: 100%;
+                font-weight: 600;
+                display: inline-block;
+                text-align: center;
+                padding: 17px 0;
+                @include media-breakpoint-down(sm){
+                    padding: 10px 0;
+                }
+                &:hover{
+                    background-color: var(--theme-color-dark);
+                    color: var(--theme-color-light);
+                }
+            }
+        }
+        .theme-btn{
+            padding: 20px 40px;
+            text-align: center;
+        }
+    }
+}

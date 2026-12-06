@@ -1,0 +1,580 @@
+/*** 
+
+====================================================================
+  banner section
+====================================================================
+
+***/
+
+.banner-slider-rtl,
+.banner-slider{
+    .slick-dots {
+        bottom: auto;
+        top: 50%;
+        right: 20vw;
+        transform: translateY(-50%);
+        li {
+            display: block;
+            button {
+                width: 100px;
+                height: 2px;
+                transition: all 0.3s ease;
+                background-color: #686868;
+                border-radius: unset;
+                &:before {
+                    display: none;
+                }
+            }
+            &.slick-active {
+                button {
+                    width: 150px;
+                    background-color: var(--theme-color1);
+                }
+            }
+        }
+        @include media-breakpoint-down(sm) {
+            top: auto;
+            transform: unset;
+            bottom: 40px;
+            width: 100%;
+            right: auto;
+            text-align: center;
+            li {
+                display: inline-block;
+                button {
+                    width: 10px;
+                    height: 10px;
+                }
+                &.slick-active {
+                    button {
+                        width: 10px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.banner-section{
+    position: relative;
+    height: 100vh;
+    .banner-slider-rtl,
+    .banner-slider{
+        height: 100%;
+        .slick-list,
+        .slick-track {
+            height: 100%;
+            .banner-slide {
+                height: 100%;
+            }
+        }
+        .slick-dots {
+            position: absolute;
+            top:50%;
+            transform: translateY(-50%);
+            right: 7vw;
+            width: auto;
+            bottom: auto;
+            @include media-breakpoint-down(sm){
+                width: 100%;
+                bottom: 50px;
+                top:unset;
+                transform: unset;
+                right: 0;
+            }
+            li {
+                width: auto;
+                height: auto;
+                margin:0;
+                margin-bottom: 16px;
+                position: relative;
+                &:before {
+                    content: '';
+                    position: absolute;
+                    top:-5px;
+                    left: -5px;
+                    width: 18px;
+                    height: 18px;
+                    border:2px solid #fff;
+                    border-radius: 50%;
+                    opacity: 0;
+                    visibility: hidden;
+                    transition: all 0.3s ease;
+                }
+                &:last-child {
+                    margin-bottom: 0;
+                }
+                button {
+                    width: 8px;
+                    height: 8px;
+                    background-color: #a3a3a3;
+                    border-radius: 50%;
+                    padding: 0;
+                }
+                &.slick-active {
+                    width: auto;
+                    &:before {
+                        opacity: 1;
+                        visibility: visible;
+                    }
+                    button {
+                        width: 8px;
+                        background-color: #fff;
+                    }
+                }
+                @include media-breakpoint-down(sm) {
+                    margin-right: 20px;
+                    margin-bottom: 0;
+                    &:last-child {
+                        margin-right: 0;
+                    }
+                }
+            }
+        }
+        .banner-slide{
+            position: relative;
+            height: 100%;
+            > img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            @include media-breakpoint-down(sm){
+                height: 735px;
+            }
+            .outer-box{
+                position: absolute;
+                top: 50%;
+                left: 0;
+                width: 100%;
+                transform: translateY(-50%);
+                .content-box{
+                    max-width: 910px;
+                    @include media-breakpoint-down(md) {
+                        max-width: 500px;
+                    }
+                    .sub-title{
+                        position: relative;
+                        font-size: 24px;
+                        color: var(--theme-color-light);
+                        text-transform: uppercase;
+                        margin-bottom: 8px;
+                        display: inline-block;
+                        margin-bottom: 15px;
+                        @include media-breakpoint-down(md) {
+                            font-size: 18px;
+                        }
+                    }
+                    h1{
+                        font-size: 100px;
+                        position: relative;
+                        color: var(--theme-color-light);
+                        font-weight: 500;
+                        font-family: var(--title-font2);
+                        line-height: 90px;
+                        margin-bottom: 58px;
+                        @include media-breakpoint-down(xxl){
+                            font-size: 58px;
+                            line-height: 70px;
+                        }
+                        span{
+                            color: var(--theme-color1);
+                        }
+                        @include media-breakpoint-down(md){
+                            font-size: 50px;
+                            line-height: 70px;
+                        }
+                        @include media-breakpoint-down(sm){
+                            font-size: 41px;
+                            line-height: 55px;
+                        }
+                    }
+                    .banner-btn{
+                        background-color: var(--theme-color1);
+                        border-radius: 0;
+                        font-weight: 600;
+                        color: var(--theme-color-light);
+                        display: inline-block;
+                        padding: 19px 50px 16px;
+                        font-family: var(--title-font2);
+                        letter-spacing: 2px;
+                        @include media-breakpoint-down(md){
+                            font-size: 20px;
+                        }
+                        @include media-breakpoint-down(sm){
+                            padding: 0 40px;
+                            height: 60px;
+                            line-height: 60px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/*** 
+
+====================================================================
+  banner section two
+====================================================================
+
+***/
+
+.banner-section-two{
+    position: relative;
+    .banner-slider{
+        @include media-breakpoint-down(md) {
+            height: 600px;
+        }
+        @include media-breakpoint-down(sm) {
+            height: 550px;
+        }
+        @include media-breakpoint-down(md) {
+            .slick-dots{
+                bottom: 130px;
+            } 
+        }  
+        .banner-slide{
+            position: relative;
+            height: 100%;
+            max-height: 863px;
+            > img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            @include media-breakpoint-down(xl){
+                height: 680px;
+            }
+            @include media-breakpoint-down(md){
+                height: 515px;
+            }
+            .outer-box{
+                position: absolute;
+                top: 50%;
+                left: 0;
+                width: 100%;
+                transform: translateY(-50%);
+                .content-box{
+                    text-align: center;
+                    
+                    @include media-breakpoint-down(sm) {
+                        padding-right: 0;
+                    }
+                    .sub-title{
+                        position: relative;
+                        font-size: 36px;
+                        color: var(--theme-color-light);
+                        letter-spacing: 10px;
+                        margin-bottom: 8px;
+                        display: inline-block;
+                        margin-bottom: 20px;
+                        @include media-breakpoint-down(md) {
+                            font-size: 18px;
+                        }
+                    }
+                    h1{
+                        font-size: 130px;
+                        position: relative;
+                        color: var(--theme-color-light);
+                        font-weight: 700;
+                        font-family: var(--title-font2);
+                        line-height: 140px;
+                        margin-bottom: 28px;
+                        text-transform: uppercase;
+                        @include media-breakpoint-down(xxl){
+                            font-size: 58px;
+                            line-height: 70px;
+                        }
+                        span{
+                            color: var(--theme-color1);
+                        }
+                        @include media-breakpoint-down(md){
+                            font-size: 50px;
+                            line-height: 70px;
+                        }
+                        @include media-breakpoint-down(sm){
+                            font-size: 35px;
+                            line-height: 45px;
+                        }
+                    }
+                    .banner-btn{
+                        background-color: var(--theme-color1);
+                        border-radius: 0;
+                        font-weight: 600;
+                        color: var(--theme-color-light);
+                        display: inline-block;
+                        padding: 19px 50px 16px;
+                        font-family: var(--title-font2);
+                        letter-spacing: 2px;
+                        @include media-breakpoint-down(md){
+                            font-size: 20px;
+                        }
+                    }
+                }
+            }
+        }
+        .slick-dots {
+            width: auto;
+            z-index: 99;
+            right: 5vw;
+            @include media-breakpoint-down(sm) {
+                width: 100%;
+                right: auto;
+                text-align: center;
+            }
+            li {
+                width: auto;
+                height: auto;
+                margin-bottom: 6px;
+                &:last-child {
+                    margin-bottom: 0;
+                }
+                button {
+                    width: 16px;
+                    height: 16px;
+                    border:1px solid #fff;
+                    border-radius: 50%;
+                    background:transparent;
+                }
+                &.slick-active {
+                    button {
+                        background: #fff;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+/*** 
+
+====================================================================
+  banner section three
+====================================================================
+
+***/
+
+.banner-section-three{
+    position: relative;
+    .banner-slider{
+        @include media-breakpoint-down(md) {
+            height: 600px;
+        }
+        @include media-breakpoint-down(sm) {
+            height: 550px;
+        }
+        .banner-slide{
+            position: relative;
+            height: 100%;
+            > img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            @include media-breakpoint-down(xl){
+                height: 680px;
+            }
+            .outer-box{
+                position: absolute;
+                top: 50%;
+                left: 0;
+                width: 100%;
+                transform: translateY(-50%);
+                margin-top: -39px;
+                @include media-breakpoint-down(sm) {
+                    margin-top: -90px;
+                }
+                .content-box{
+                    padding-right: 100px;
+                    @include media-breakpoint-down(xxl){
+                        max-width: 890px;
+                    }
+                    @include media-breakpoint-down(sm) {
+                        padding-right: 0;
+                    }
+                    .sub-title{
+                        position: relative;
+                        font-size: 24px;
+                        color: var(--theme-color-light);
+                        text-transform: uppercase;
+                        margin-bottom: 8px;
+                        display: inline-block;
+                        margin-bottom: 15px;
+                        @include media-breakpoint-down(md) {
+                            font-size: 18px;
+                        }
+                    }
+                    h1{
+                        font-size: 100px;
+                        position: relative;
+                        color: var(--theme-color-light);
+                        font-weight: 500;
+                        font-family: var(--title-font2);
+                        line-height: 110px;
+                        margin-bottom: 28px;
+                        text-transform: uppercase;
+                        @include media-breakpoint-down(xxl){
+                            font-size: 58px;
+                            line-height: 70px;
+                        }
+                        span{
+                            color: var(--theme-color1);
+                        }
+                        @include media-breakpoint-down(md){
+                            font-size: 50px;
+                            line-height: 70px;
+                        }
+                        @include media-breakpoint-down(md){
+                            font-size: 43px;
+                            line-height: 55px;
+                        }
+                    }
+                    .banner-btn{
+                        background-color: var(--theme-color1);
+                        border-radius: 0;
+                        font-weight: 600;
+                        color: var(--theme-color-light);
+                        display: inline-block;
+                        padding: 19px 50px 16px;
+                        font-family: var(--title-font2);
+                        letter-spacing: 2px;
+                        @include media-breakpoint-down(md){
+                            font-size: 20px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+
+/*** 
+
+====================================================================
+  banner section four
+====================================================================
+
+***/
+
+.banner-section-four{
+    position: relative;
+    height: 100vh;
+    .slick-dots {
+        display: none !important;
+    }
+    @include media-breakpoint-down(sm) {
+        .theme-btn {
+            padding: 0 25px;
+            height: 50px;
+            line-height: 50px;
+        }
+    }
+    .banner-slider {
+        height: 100%;
+        .slick-list {
+            height: 100%;
+            .slick-track {
+                height: 100%;
+                .slick-slide {
+                    height: 100%;
+                }
+            }
+        }
+    }
+    .banner-slider{
+        .banner-slide{
+            position: relative;
+            height: 100%;
+            max-height: 100%;
+            > img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            @include media-breakpoint-down(sm){
+                height: 735px;
+            }
+            .outer-box{
+                position: absolute;
+                top: 50%;
+                left: 0;
+                width: 100%;
+                transform: translateY(-50%);
+                margin-top: 90px;
+                .content-box{
+                    max-width: 910px;
+                    .sub-title{
+                        position: relative;
+                        font-size: 18px;
+                        font-weight: 600;
+                        color: var(--theme-color-light);
+                        text-transform: uppercase;
+                        margin-bottom: 8px;
+                        letter-spacing: 5px;
+                        display: inline-block;
+                        font-family: var(--title-font2);
+                        margin-bottom: 48px;
+                        &::before{
+                            content: "";
+                            position: absolute;
+                            bottom: -14px;
+                            left: 0;
+                            width: 260px;
+                            height: 10px;
+                            background-image: url(../images/resource/banner-line.png);
+                        }
+                    }
+                    h1{
+                        font-size: 100px;
+                        position: relative;
+                        color: var(--theme-color-light);
+                        font-weight: 500;
+                        font-family: var(--title-font2);
+                        line-height: 90px;
+                        margin-bottom: 58px;
+                        @include media-breakpoint-down(xxl){
+                            font-size: 58px;
+                            line-height: 70px;
+                        }
+                        span{
+                            color: var(--theme-color1);
+                        }
+                        @include media-breakpoint-down(md){
+                            font-size: 50px;
+                            line-height: 70px;
+                        }
+                        @include media-breakpoint-down(sm){
+                            font-size: 41px;
+                            line-height: 55px;
+                        }
+                    }
+                    .banner-btn{
+                        background-color: var(--theme-color1);
+                        border-radius: 0;
+                        font-weight: 600;
+                        color: var(--theme-color-light);
+                        display: inline-block;
+                        padding: 19px 50px 16px;
+                        font-family: var(--title-font2);
+                        letter-spacing: 2px;
+                        @include media-breakpoint-down(md){
+                            font-size: 20px;
+                        }
+                        @include media-breakpoint-down(sm){
+                            padding: 0 40px;
+                            height: 60px;
+                            line-height: 60px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+

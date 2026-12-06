@@ -1,0 +1,312 @@
+.clients-section{
+    position: relative;
+    padding: 87px 0 146px;
+    border-top: 1px solid #dbe2e7;
+    @include media-breakpoint-down(xxl){
+        padding: 120px 0;
+    }
+    @include media-breakpoint-down(md){
+        padding: 70px 0;
+    }
+}
+
+
+
+/*** 
+
+====================================================================
+    Clients Section two
+====================================================================
+
+***/
+
+
+.client-block-two{
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    a {
+        position: relative;
+        padding: 26px 30px 29px;
+        display: inline-block;
+        transition: all 300ms ease;
+        text-align: center;
+        &:hover{
+            background-color: #f6f6f6;
+            img {
+                opacity: 1;
+            }
+        }
+    }
+    img {
+        display: inline-block !important;
+        width: auto !important;
+        transition: all 0.3s ease;
+    }
+}
+
+
+/*** 
+
+====================================================================
+    Clients Section three
+====================================================================
+
+***/
+
+.clients-section-three{
+    position: relative;
+    padding: 120px 0 111px;
+    @include media-breakpoint-down(md) {
+        padding-bottom: 80px;
+    }
+    .content-column{
+        position: relative;
+        .slider-buttons {
+            position: absolute;
+            top:65px;
+            right: 15px;
+            @include media-breakpoint-down(xl) {
+                top:0;
+                right: 15px;
+            }
+            @include media-breakpoint-down(sm) {
+                display: none;
+            }
+            button {
+                width: 50px;
+                height: 50px;
+                border:1px solid var(--theme-color1);
+                background:#fff;
+                left: auto;
+                right: 0;
+                top:-85px;
+                transform: unset;
+                transition: all 0.3s ease;
+                margin-right: 10px;
+                &:last-child {
+                    margin-right: 0;
+                }
+                &:hover {
+                    background: var(--theme-color1);
+                    color: #fff;
+                }
+            }
+        }
+        .inner-column{
+            background-color: var(--theme-color-light);
+            padding: 60px 58px 56px 58px;
+            margin-right: -405px;
+            @include media-breakpoint-down(xl) {
+                margin-right: 0;
+                padding: 0;
+            }
+            @include media-breakpoint-down(lg){
+                margin-right: 0;
+            }
+            .sec-title{
+                font-family: var(--text-font2);
+                font-size: 50px;
+                font-weight: 700;
+                margin-bottom: 40px;
+                @include media-breakpoint-down(md) {
+                    font-size: 36px;
+                    line-height: 44px;
+                    max-width: 50%;
+                }
+                @include media-breakpoint-down(sm){
+                    font-size: 35px;
+                    line-height: 37px;
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+    .image-column{
+        @include media-breakpoint-down(xl) {
+            display: none;
+        }
+        .inner-column{
+            margin: 0 -458px 0 -367px;
+            @include media-breakpoint-down(lg){
+                margin: 0;
+            }
+        }
+    }
+}
+
+.client-block-three{
+    @include media-breakpoint-down(lg){
+        margin-bottom: 30px;
+    }
+    .inner-box{
+        border: 1px solid #ffb78a;
+        margin-right: -1px;
+        @include media-breakpoint-down(lg){
+            margin-right: 0;
+        }
+        .content-box{
+            padding: 39px 39px 26px;
+            position: relative;
+            .testi-icon {
+                position: absolute;
+                top: 30px;
+                right: 50px;
+                img {
+                    filter: grayscale(100%);
+                    transition: all 0.3s ease;
+                }
+            }
+            &:hover {
+                .testi-icon {
+                    img {
+                        filter: grayscale(0);
+                        transform: rotateY(-360deg);
+                    }
+                }
+            }
+            .image{
+                margin-bottom: 25px;
+            }
+            ul{
+                display: flex;
+                margin-bottom: 18px;
+                li{
+                    color: #ff7016;
+                    margin-right: 7px;
+                    &:last-child{
+                        margin-right: 0;
+                    }
+                }
+            }
+            .text{
+                font-family: var(--text-font2);
+                color: #707276;
+            }
+        }
+        .auther-info{
+            border-top: 1px solid #ffb78a;
+            padding: 24px 39px 30px;
+            .title{
+                font-family: var(--title-font2);
+                font-weight: 600;
+                margin-bottom: 4px;
+            }
+            span{
+                color: var(--theme-color1);
+                font-family: var(--text-font2);
+            }
+        }
+    }
+}
+
+
+/*** 
+
+====================================================================
+    Clients Section four
+====================================================================
+
+***/
+
+.clients-section-four{
+    position: relative;
+}
+
+.sponsors-outer{
+    position: relative;
+    padding: 73px 0px 106px;
+    border-top: 1px solid #dcdcdc;
+    @include media-breakpoint-down(sm){
+        border-top: 0;
+        padding-top: 0;
+        padding-bottom: 60px;
+    }
+    span{
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 14px;
+        font-family: var(--text-font2);
+        color: #8e8e8e;
+        text-transform: uppercase;
+        background-color: var(--theme-color-light);
+        padding: 0 25px;
+        @include media-breakpoint-down(sm){
+            width: 100%;
+            text-align: center;
+            position: static;
+            transform: unset;
+            margin-bottom: 30px;
+            display: block;
+            padding: 0;
+        }
+    }
+}
+
+.client-block-two{
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    a {
+        position: relative;
+        padding: 26px 30px 29px;
+        display: inline-block;
+        transition: all 300ms ease;
+        text-align: center;
+        &:hover{
+            background-color: #f6f6f6;
+            img {
+                opacity: 1;
+            }
+        }
+    }
+    img {
+        display: inline-block !important;
+        width: auto !important;
+        transition: all 0.3s ease;
+    }
+}
+
+
+/*** 
+
+====================================================================
+    Clients Section four
+====================================================================
+
+***/
+
+.clients-section-five{
+    position: relative;
+    position: relative;
+    padding: 87px 0 86px;
+    border-top: 1px solid #dbe2e7;
+    @include media-breakpoint-down(xxl){
+        padding: 120px 0;
+    }
+    @include media-breakpoint-down(md){
+        padding: 70px 0;
+    }
+}
+
+.client-block-five{
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    a {
+        position: relative;
+        display: inline-block;
+        transition: all 300ms ease;
+        text-align: center;
+    }
+    img {
+        display: inline-block !important;
+        width: auto !important;
+        transition: all 0.3s ease;
+    }
+}
+
+
+

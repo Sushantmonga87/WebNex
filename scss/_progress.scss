@@ -1,0 +1,112 @@
+/*** 
+
+====================================================================
+    pricing Section
+====================================================================
+
+***/
+
+.progress-section{
+  position: relative;
+  padding: 120px 0;
+  margin-top: -200px;
+  z-index: 0;
+  .skills .skill-item .skill-bar {
+    width: 100%;
+  }
+  .skill-item {
+    .skill-title {
+      font-size: 16px;
+      font-weight: 500;
+      font-family: var(--title-font2);
+      margin-bottom: 8px;;
+    }
+  }
+  .skills {
+    margin-bottom: 25px;
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  &::before{
+    background-image: url(../images/resource/base.png);
+    content: "";
+    height: 257px;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 362px;
+    z-index: 99;
+    @include media-breakpoint-down(lg){
+      display: none;
+    }
+  }
+  &::after{
+    background-color: var(--theme-color-light);
+    content: "";
+    height: 100%;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 400px;
+    z-index: -1;
+    @include media-breakpoint-down(xxl){
+      display: none;
+    }
+  }
+  .content-column{
+    .inner-column{
+      position: relative;
+      padding-top: 85px;
+      padding-left: 45px;
+      margin-left: -14px;
+      background-color: var(--theme-color-light);
+      @include media-breakpoint-down(xxl){
+        padding: 47px 30px 0 30px;
+      }
+      @include media-breakpoint-down(lg) {
+        padding-left: 15px;
+        padding-right: 15px;
+      }
+      .sec-title{
+        margin-bottom: 41px;
+        h2{
+          font-size: 50px;
+          font-weight: 700;
+          font-family: var(--title-font2);
+          @include media-breakpoint-down(md){
+            font-size: 35px;
+            line-height: 45px;
+          }
+          @include media-breakpoint-down(sm) {
+            font-size: 27px;
+            line-height: 35px;
+          }
+        }
+        .text{
+          margin-top: 32px;
+        }
+      }
+    }
+  }
+  .image-column{
+    .inner-column{
+      .image-box{
+        .image{
+          img{
+            border-radius: 10px 0 0 10px;
+            @include media-breakpoint-down(lg){
+              width: 100%;
+              border-radius: 10px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@keyframes progressBar {
+  0% { width: 0; }
+  100% { width: 100%; }
+}

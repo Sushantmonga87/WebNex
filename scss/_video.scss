@@ -1,0 +1,65 @@
+/*** 
+
+====================================================================
+  video-section
+====================================================================
+
+***/
+
+.video-section{
+    position: relative;
+    padding: 209px 0 120px;
+    margin-top: -69px;
+    background-image: url(../images/background/video-bg.jpg);
+    @include media-breakpoint-down(sm){
+        padding-top: 150px;
+    }
+    .outer-box{
+        text-align: center;
+        .sec-title-two{
+            margin-bottom: 46px;
+            h2{
+                @include media-breakpoint-down(sm){
+                    font-size: 28px;
+                    line-height: 40px;
+                }
+            }
+        }
+        .btn-box{
+            position: relative;
+            display: inline-block;
+            &::before{
+                content: "";
+                position: absolute;
+                top: -15px;
+                left: -15px;
+                width: 108px;
+                height: 108px;
+                border: 2px solid #6f6f6f;
+                border-radius: 50%;
+            }
+            .play-now{
+                display: inline-block;
+                width: 77px;
+                height: 77px;
+                line-height: 77px;
+                text-align: center;
+                background-color: var(--theme-color1);
+                color: var(--theme-color-light);
+                border-radius: 50%;
+                .ripple{
+                    &::before{
+                        top: 51%;
+                        height: 108px;
+                        width: 108px;
+                    }
+                    &::after{
+                        height: 108px;
+                        width: 108px;
+                    }
+                }
+            }
+        }
+    }
+}
+

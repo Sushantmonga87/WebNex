@@ -1,0 +1,85 @@
+/*** 
+
+====================================================================
+    marquee section
+====================================================================
+
+***/
+.marquee-section {
+    position: relative;
+    background: #fec63f;
+    padding: 21px 0 20px;
+    .inner-container {
+        max-width: 1812px;
+        margin: 0 auto;
+    }
+    .marquee {
+        position: relative;
+        --duration: 30s;
+        --gap: 0px;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        overflow: hidden;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+        gap: var(--gap);
+    }
+    .marquee-block {
+        -ms-flex-negative: 0;
+        flex-shrink: 0;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        -ms-flex-pack: distribute;
+        justify-content: space-around;
+        gap: var(--gap);
+        min-width: 100%;
+        -webkit-animation: scroll var(--duration) linear infinite;
+        animation: scroll var(--duration) linear infinite;
+        margin-right: 50px;
+        .content-box {
+            position: relative;
+            margin-right: 50px;
+            &:last-child {
+                margin-right: 0;
+            }
+            .title {
+                font-family: var(--title-font);
+                font-size: 20px;
+                font-weight: 700;
+                margin-bottom: 0;
+                color:#18191c;
+                text-transform: uppercase;
+            }
+        }
+    }
+  }
+  
+
+  
+  @-webkit-keyframes scroll {
+    0% {
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
+    100% {
+      -webkit-transform: translateX(calc(-100% - var(--gap)));
+      transform: translateX(calc(-100% - var(--gap)));
+    }
+  }
+  @keyframes scroll {
+    0% {
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
+    100% {
+      -webkit-transform: translateX(calc(-100% - var(--gap)));
+      transform: translateX(calc(-100% - var(--gap)));
+    }
+  }
