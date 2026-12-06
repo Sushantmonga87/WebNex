@@ -1,3 +1,6 @@
+import orangeLogo from '../../images/Orangelogo.webp';
+import whiteLogo from '../../images/Whitelogo.webp';
+
 export default function SiteHeader() {
   return (
 <header className={"main-header header-style-three v1"}>
@@ -98,8 +101,8 @@ export default function SiteHeader() {
             <div className={"logo"}>
               <a href={"/"} className={"site-brand"}>
                 <picture className={"site-brand-mark"}>
-                  <source media={"(max-width: 767.98px)"} srcSet={"images/Orangelogo.webp"} />
-                  <img src={"images/Whitelogo.webp"} alt={""} />
+                  <source media={"(max-width: 767.98px)"} srcSet={orangeLogo} />
+                  <img src={whiteLogo} alt={""} />
                 </picture>
                 <span className={"site-brand-name"}>WebNex</span>
               </a>
@@ -169,7 +172,7 @@ export default function SiteHeader() {
           {" "}
           <div className={"nav-logo"}>
             <a href={"/"} className={"site-brand"}>
-              <img className={"site-brand-mark"} src={"images/Whitelogo.webp"} alt={""} />
+              <img className={"site-brand-mark"} src={whiteLogo} alt={""} />
               <span className={"site-brand-name"}>WebNex</span>
             </a>
           </div>
@@ -316,7 +319,7 @@ export default function SiteHeader() {
           <div className={"logo"}>
             {" "}
             <a href={"/"} className={"site-brand"} title={""}>
-              <img className={"site-brand-mark"} src={"images/Orangelogo.webp"} alt={""} />
+              <img className={"site-brand-mark"} src={orangeLogo} alt={""} />
               <span className={"site-brand-name"}>WebNex</span>
             </a>
             {" "}
