@@ -2,6 +2,24 @@
   min-height: 100vh;
 }
 
+@media (min-width: 992px) {
+  .legacy-page .main-header.header-style-three.v1 .header-lower .main-box {
+    justify-content: space-between;
+  }
+
+  .legacy-page .main-header.header-style-three.v1 .header-lower .main-box .nav-outer {
+    display: block;
+    position: absolute;
+    left: 50%;
+    margin: 0;
+    transform: translateX(-50%);
+  }
+
+  .legacy-page .main-header.header-style-three.v1 .header-lower .mobile-nav-toggler {
+    display: none;
+  }
+}
+
 .legacy-page .clients-section,
 .legacy-page .clients-section-two,
 .legacy-page .clients-section-five {
