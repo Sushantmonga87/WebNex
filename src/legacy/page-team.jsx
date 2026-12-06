@@ -89,7 +89,7 @@ export default function PagePageTeam() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/teamv3-1.jpg"} alt={""} />
                 </a>
               </figure>
@@ -123,7 +123,7 @@ export default function PagePageTeam() {
             <div className={"info-box"}>
               {" "}
               <h4 className={"name"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   {"Ramit Langhua"}
                 </a>
               </h4>
@@ -146,7 +146,7 @@ export default function PagePageTeam() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/teamv3-2.jpg"} alt={""} />
                 </a>
               </figure>
@@ -180,7 +180,7 @@ export default function PagePageTeam() {
             <div className={"info-box"}>
               {" "}
               <h4 className={"name"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   {"Mohan Buwatre"}
                 </a>
               </h4>
@@ -203,7 +203,7 @@ export default function PagePageTeam() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/teamv3-3.jpg"} alt={""} />
                 </a>
               </figure>
@@ -237,7 +237,7 @@ export default function PagePageTeam() {
             <div className={"info-box"}>
               {" "}
               <h4 className={"name"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   {"Alira Sinaghe"}
                 </a>
               </h4>

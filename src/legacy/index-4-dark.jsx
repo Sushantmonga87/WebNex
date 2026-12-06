@@ -83,7 +83,7 @@ export default function PageIndex4Dark() {
                 {"Design Agency"}
               </h1>
               {" "}
-              <a href={"/page-about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
+              <a href={"/about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
                 {"Discover More"}
               </a>
               {" "}
@@ -139,7 +139,7 @@ export default function PageIndex4Dark() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   {"SEO & Digital Marketing"}
                 </a>
               </h4>
@@ -148,7 +148,7 @@ export default function PageIndex4Dark() {
                 {" Tailored solutions that combine strategy, thoughtful design, reliable technology, and ongoing support."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 {"view more"}
                 <i className={"fa fa-arrow-right"}></i>
               </a>
@@ -181,7 +181,7 @@ export default function PageIndex4Dark() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   {"Web Application Development"}
                 </a>
               </h4>
@@ -190,7 +190,7 @@ export default function PageIndex4Dark() {
                 {" Tailored solutions that combine strategy, thoughtful design, reliable technology, and ongoing support."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 {"view more"}
                 <i className={"fa fa-arrow-right"}></i>
               </a>
@@ -223,7 +223,7 @@ export default function PageIndex4Dark() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   {"Website Development"}
                 </a>
               </h4>
@@ -232,7 +232,7 @@ export default function PageIndex4Dark() {
                 {" Tailored solutions that combine strategy, thoughtful design, reliable technology, and ongoing support."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 {"view more"}
                 <i className={"fa fa-arrow-right"}></i>
               </a>
@@ -380,7 +380,7 @@ export default function PageIndex4Dark() {
               {" "}
             </ul>
             {" "}
-            <a href={"/page-about"} className={"theme-btn"}>
+            <a href={"/about"} className={"theme-btn"}>
               {"Dicover More"}
             </a>
             {" "}
@@ -797,12 +797,12 @@ export default function PageIndex4Dark() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -832,12 +832,12 @@ export default function PageIndex4Dark() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -867,12 +867,12 @@ export default function PageIndex4Dark() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -902,12 +902,12 @@ export default function PageIndex4Dark() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -937,12 +937,12 @@ export default function PageIndex4Dark() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -972,12 +972,12 @@ export default function PageIndex4Dark() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -1007,12 +1007,12 @@ export default function PageIndex4Dark() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -1042,12 +1042,12 @@ export default function PageIndex4Dark() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}

@@ -80,7 +80,7 @@ export default function PageIndex() {
                 {" for web development & growth"}
               </h1>
               {" "}
-              <a href={"/page-about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
+              <a href={"/about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
                 {"Discover More"}
               </a>
               {" "}
@@ -110,7 +110,7 @@ export default function PageIndex() {
                 {" for web development & growth"}
               </h1>
               {" "}
-              <a href={"/page-about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
+              <a href={"/about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
                 {"Discover More"}
               </a>
               {" "}
@@ -140,7 +140,7 @@ export default function PageIndex() {
                 {" for web development & growth"}
               </h1>
               {" "}
-              <a href={"/page-about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
+              <a href={"/about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
                 {"Discover More"}
               </a>
               {" "}
@@ -170,7 +170,7 @@ export default function PageIndex() {
           <div className={"content-box"}>
             {" "}
             <h6 className={"title"}>
-              <a href={"/page-about"}>
+              <a href={"/about"}>
                 {"*Transofrm ideas into reality"}
               </a>
             </h6>
@@ -181,7 +181,7 @@ export default function PageIndex() {
           <div className={"content-box"}>
             {" "}
             <h6 className={"title"}>
-              <a href={"/page-about"}>
+              <a href={"/about"}>
                 {"*INSPIRED WITH CREATIVITY "}
               </a>
             </h6>
@@ -192,7 +192,7 @@ export default function PageIndex() {
           <div className={"content-box"}>
             {" "}
             <h6 className={"title"}>
-              <a href={"/page-about"}>
+              <a href={"/about"}>
                 {"*Design & development craft"}
               </a>
             </h6>
@@ -203,7 +203,7 @@ export default function PageIndex() {
           <div className={"content-box"}>
             {" "}
             <h6 className={"title"}>
-              <a href={"/page-about"}>
+              <a href={"/about"}>
                 {"*unlock the potential"}
               </a>
             </h6>
@@ -214,7 +214,7 @@ export default function PageIndex() {
           <div className={"content-box"}>
             {" "}
             <h6 className={"title"}>
-              <a href={"/page-about"}>
+              <a href={"/about"}>
                 {"*Transofrm ideas into reality"}
               </a>
             </h6>
@@ -229,7 +229,7 @@ export default function PageIndex() {
           <div className={"content-box"}>
             {" "}
             <h6 className={"title"}>
-              <a href={"/page-about"}>
+              <a href={"/about"}>
                 {"*Transofrm ideas into reality"}
               </a>
             </h6>
@@ -240,7 +240,7 @@ export default function PageIndex() {
           <div className={"content-box"}>
             {" "}
             <h6 className={"title"}>
-              <a href={"/page-about"}>
+              <a href={"/about"}>
                 {"*INSPIRED WITH CREATIVITY "}
               </a>
             </h6>
@@ -251,7 +251,7 @@ export default function PageIndex() {
           <div className={"content-box"}>
             {" "}
             <h6 className={"title"}>
-              <a href={"/page-about"}>
+              <a href={"/about"}>
                 {"*Design & development craft"}
               </a>
             </h6>
@@ -262,7 +262,7 @@ export default function PageIndex() {
           <div className={"content-box"}>
             {" "}
             <h6 className={"title"}>
-              <a href={"/page-about"}>
+              <a href={"/about"}>
                 {"*unlock the potential"}
               </a>
             </h6>
@@ -273,7 +273,7 @@ export default function PageIndex() {
           <div className={"content-box"}>
             {" "}
             <h6 className={"title"}>
-              <a href={"/page-about"}>
+              <a href={"/about"}>
                 {"*Transofrm ideas into reality"}
               </a>
             </h6>
@@ -304,13 +304,13 @@ export default function PageIndex() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"/page-about"}>
+                <a href={"/about"}>
                   <img src={"images/resource/about4-1.jpg"} alt={""} />
                 </a>
               </figure>
               {" "}
               <figure className={"image-2 overlay-anim"}>
-                <a href={"/page-about"}>
+                <a href={"/about"}>
                   <img src={"images/resource/about4-2.png"} alt={""} />
                 </a>
               </figure>
@@ -318,7 +318,7 @@ export default function PageIndex() {
               <div className={"exp-box bounce-y"}>
                 {" "}
                 <figure className={"image"}>
-                  <a href={"/page-about"}>
+                  <a href={"/about"}>
                     <img src={"images/resource/icon1-1.png"} alt={""} />
                   </a>
                 </figure>
@@ -373,14 +373,14 @@ export default function PageIndex() {
             {" "}
             <div className={"btn-box d-sm-flex align-items-center justify-content-start"}>
               {" "}
-              <a href={"/page-about"} className={"theme-btn"}>
+              <a href={"/about"} className={"theme-btn"}>
                 {"Discover More"}
               </a>
               {" "}
               <div className={"auther-info ms-sm-5 ms-lg-2 ms-xl-5"}>
                 {" "}
                 <figure className={"image"}>
-                  <a href={"/page-about"}>
+                  <a href={"/about"}>
                     <img src={"images/resource/auther4-1.png"} alt={""} />
                   </a>
                 </figure>
@@ -451,7 +451,7 @@ export default function PageIndex() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details?service=seo-digital-marketing"}>
+                <a href={"/service-details?service=seo-digital-marketing"}>
                   {"SEO & Digital Marketing"}
                 </a>
               </h4>
@@ -460,7 +460,7 @@ export default function PageIndex() {
                 {"Tailored solutions that combine strategy, thoughtful design, reliable technology, and ongoing support."}
               </div>
               {" "}
-              <a href={"/page-service-details?service=seo-digital-marketing"} className={"view-more"}>
+              <a href={"/service-details?service=seo-digital-marketing"} className={"view-more"}>
                 {"view more"}
                 <i className={"fa fa-arrow-right"}></i>
               </a>
@@ -493,7 +493,7 @@ export default function PageIndex() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details?service=web-application-development"}>
+                <a href={"/service-details?service=web-application-development"}>
                   {"Web Application Development"}
                 </a>
               </h4>
@@ -502,7 +502,7 @@ export default function PageIndex() {
                 {"Tailored solutions that combine strategy, thoughtful design, reliable technology, and ongoing support."}
               </div>
               {" "}
-              <a href={"/page-service-details?service=web-application-development"} className={"view-more"}>
+              <a href={"/service-details?service=web-application-development"} className={"view-more"}>
                 {"view more"}
                 <i className={"fa fa-arrow-right"}></i>
               </a>
@@ -535,7 +535,7 @@ export default function PageIndex() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details?service=website-development"}>
+                <a href={"/service-details?service=website-development"}>
                   {"Website Development"}
                 </a>
               </h4>
@@ -544,7 +544,7 @@ export default function PageIndex() {
                 {"Tailored solutions that combine strategy, thoughtful design, reliable technology, and ongoing support."}
               </div>
               {" "}
-              <a href={"/page-service-details?service=website-development"} className={"view-more"}>
+              <a href={"/service-details?service=website-development"} className={"view-more"}>
                 {"view more"}
                 <i className={"fa fa-arrow-right"}></i>
               </a>
@@ -759,12 +759,12 @@ export default function PageIndex() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -796,12 +796,12 @@ export default function PageIndex() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -833,12 +833,12 @@ export default function PageIndex() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -870,12 +870,12 @@ export default function PageIndex() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -907,12 +907,12 @@ export default function PageIndex() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -944,12 +944,12 @@ export default function PageIndex() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -981,12 +981,12 @@ export default function PageIndex() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -1018,12 +1018,12 @@ export default function PageIndex() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}

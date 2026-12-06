@@ -113,12 +113,12 @@ export default function PagePageProjects() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -150,12 +150,12 @@ export default function PagePageProjects() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -187,12 +187,12 @@ export default function PagePageProjects() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -224,12 +224,12 @@ export default function PagePageProjects() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -261,12 +261,12 @@ export default function PagePageProjects() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -298,12 +298,12 @@ export default function PagePageProjects() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -335,12 +335,12 @@ export default function PagePageProjects() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}
@@ -372,12 +372,12 @@ export default function PagePageProjects() {
                   </span>
                   {" "}
                   <h4 className={"title"}>
-                    <a href={"/page-project-details"}>
+                    <a href={"/project-details"}>
                       {"App integration"}
                     </a>
                   </h4>
                   {" "}
-                  <a href={"/page-project-details"} className={"arrow-btn"}>
+                  <a href={"/project-details"} className={"arrow-btn"}>
                     <i className={"fa-solid fa-arrow-right"}></i>
                   </a>
                   {" "}

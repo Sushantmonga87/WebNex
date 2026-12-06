@@ -99,13 +99,13 @@ export default function PagePageAbout() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"/page-about"}>
+                <a href={"/about"}>
                   <img src={"images/resource/about4-1.jpg"} alt={""} />
                 </a>
               </figure>
               {" "}
               <figure className={"image-2 overlay-anim"}>
-                <a href={"/page-about"}>
+                <a href={"/about"}>
                   <img src={"images/resource/about4-2.png"} alt={""} />
                 </a>
               </figure>
@@ -113,7 +113,7 @@ export default function PagePageAbout() {
               <div className={"exp-box bounce-y"}>
                 {" "}
                 <figure className={"image"}>
-                  <a href={"/page-about"}>
+                  <a href={"/about"}>
                     <img src={"images/resource/icon1-1.png"} alt={""} />
                   </a>
                 </figure>
@@ -168,14 +168,14 @@ export default function PagePageAbout() {
             {" "}
             <div className={"btn-box"}>
               {" "}
-              <a href={"/page-about"} className={"theme-btn"}>
+              <a href={"/about"} className={"theme-btn"}>
                 {"Discover More"}
               </a>
               {" "}
               <div className={"auther-info"}>
                 {" "}
                 <figure className={"image"}>
-                  <a href={"/page-about"}>
+                  <a href={"/about"}>
                     <img src={"images/resource/auther4-1.png"} alt={""} />
                   </a>
                 </figure>
@@ -251,7 +251,7 @@ export default function PagePageAbout() {
                 {"We combine strategy, thoughtful design, and dependable technology to deliver results."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 <i className={"fa fa-arrow-right"}></i>
                 {"view more"}
               </a>
@@ -289,7 +289,7 @@ export default function PagePageAbout() {
                 {"We combine strategy, thoughtful design, and dependable technology to deliver results."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 <i className={"fa fa-arrow-right"}></i>
                 {"view more"}
               </a>
@@ -327,7 +327,7 @@ export default function PagePageAbout() {
                 {"We combine strategy, thoughtful design, and dependable technology to deliver results."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 <i className={"fa fa-arrow-right"}></i>
                 {"view more"}
               </a>
@@ -365,7 +365,7 @@ export default function PagePageAbout() {
                 {"We combine strategy, thoughtful design, and dependable technology to deliver results."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 <i className={"fa fa-arrow-right"}></i>
                 {"view more"}
               </a>
@@ -568,7 +568,7 @@ export default function PagePageAbout() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/teamv3-1.jpg"} alt={""} />
                 </a>
               </figure>
@@ -602,7 +602,7 @@ export default function PagePageAbout() {
             <div className={"info-box"}>
               {" "}
               <h4 className={"name"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   {"Ramit Langhua"}
                 </a>
               </h4>
@@ -625,7 +625,7 @@ export default function PagePageAbout() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/teamv3-2.jpg"} alt={""} />
                 </a>
               </figure>
@@ -659,7 +659,7 @@ export default function PagePageAbout() {
             <div className={"info-box"}>
               {" "}
               <h4 className={"name"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   {"Mohan Buwatre"}
                 </a>
               </h4>
@@ -682,7 +682,7 @@ export default function PagePageAbout() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/teamv3-3.jpg"} alt={""} />
                 </a>
               </figure>
@@ -716,7 +716,7 @@ export default function PagePageAbout() {
             <div className={"info-box"}>
               {" "}
               <h4 className={"name"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   {"Alira Sinaghe"}
                 </a>
               </h4>

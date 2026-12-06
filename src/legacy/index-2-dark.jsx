@@ -169,7 +169,7 @@ export default function PageIndex2Dark() {
             </span>
             {" "}
             <h2 className={"title"}>
-              <a href={"/page-services"}>
+              <a href={"/services"}>
                 {"A complete digital growth toolkit"}
               </a>
             </h2>
@@ -186,7 +186,7 @@ export default function PageIndex2Dark() {
             <div className={"icon-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   <img src={"images/resource/service2-1.png"} alt={""} />
                 </a>
               </figure>
@@ -196,7 +196,7 @@ export default function PageIndex2Dark() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   {"Website Development"}
                 </a>
               </h4>
@@ -219,7 +219,7 @@ export default function PageIndex2Dark() {
             <div className={"icon-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   <img src={"images/resource/service2-2.png"} alt={""} />
                 </a>
               </figure>
@@ -229,7 +229,7 @@ export default function PageIndex2Dark() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   {"Web Application Development"}
                 </a>
               </h4>
@@ -252,7 +252,7 @@ export default function PageIndex2Dark() {
             <div className={"icon-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   <img src={"images/resource/service2-3.png"} alt={""} />
                 </a>
               </figure>
@@ -262,7 +262,7 @@ export default function PageIndex2Dark() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   {"SEO & Digital Marketing"}
                 </a>
               </h4>
@@ -285,7 +285,7 @@ export default function PageIndex2Dark() {
             <div className={"icon-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   <img src={"images/resource/service2-4.png"} alt={""} />
                 </a>
               </figure>
@@ -295,7 +295,7 @@ export default function PageIndex2Dark() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   {"UI/UX Design"}
                 </a>
               </h4>
@@ -318,12 +318,12 @@ export default function PageIndex2Dark() {
             <div className={"content-box"}>
               {" "}
               <h4 className={"title"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   {"Get Your web design & development"}
                 </a>
               </h4>
               {" "}
-              <a href={"/page-service-details"} className={"ser-btn"}>
+              <a href={"/service-details"} className={"ser-btn"}>
                 {"Find Your Solution"}
               </a>
             </div>
@@ -354,13 +354,13 @@ export default function PageIndex2Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim wow fadeInUp"}>
-                <a href={"/page-about"}>
+                <a href={"/about"}>
                   <img src={"images/resource/aboutv2-1.jpg"} alt={""} />
                 </a>
               </figure>
               {" "}
               <figure className={"image-2 overlay-anim wow fadeInLeft"}>
-                <a href={"/page-about"}>
+                <a href={"/about"}>
                   <img src={"images/resource/aboutv2-2.jpg"} alt={""} />
                 </a>
               </figure>
@@ -442,7 +442,7 @@ export default function PageIndex2Dark() {
               </div>
               {" "}
               <figure className={"image overlay-anim wow fadeInUp"}>
-                <a href={"/page-about"}>
+                <a href={"/about"}>
                   <img src={"images/resource/about-auther.png"} alt={""} />
                 </a>
               </figure>
@@ -497,12 +497,12 @@ export default function PageIndex2Dark() {
                 </span>
                 {" "}
                 <h4 className={"title"}>
-                  <a href={"/page-project-details"}>
+                  <a href={"/project-details"}>
                     {"App integration"}
                   </a>
                 </h4>
                 {" "}
-                <a href={"/page-project-details"} className={"arrow-btn"}>
+                <a href={"/project-details"} className={"arrow-btn"}>
                   <i className={"fa-solid fa-arrow-right"}></i>
                 </a>
                 {" "}
@@ -532,12 +532,12 @@ export default function PageIndex2Dark() {
                 </span>
                 {" "}
                 <h4 className={"title"}>
-                  <a href={"/page-project-details"}>
+                  <a href={"/project-details"}>
                     {"App integration"}
                   </a>
                 </h4>
                 {" "}
-                <a href={"/page-project-details"} className={"arrow-btn"}>
+                <a href={"/project-details"} className={"arrow-btn"}>
                   <i className={"fa-solid fa-arrow-right"}></i>
                 </a>
                 {" "}
@@ -567,12 +567,12 @@ export default function PageIndex2Dark() {
                 </span>
                 {" "}
                 <h4 className={"title"}>
-                  <a href={"/page-project-details"}>
+                  <a href={"/project-details"}>
                     {"App integration"}
                   </a>
                 </h4>
                 {" "}
-                <a href={"/page-project-details"} className={"arrow-btn"}>
+                <a href={"/project-details"} className={"arrow-btn"}>
                   <i className={"fa-solid fa-arrow-right"}></i>
                 </a>
                 {" "}
@@ -768,7 +768,7 @@ export default function PageIndex2Dark() {
                     <div className={"content-box"}>
                       {" "}
                       <h4 className={"title"}>
-                        <a href={"/page-about"}>
+                        <a href={"/about"}>
                           {"Digital Business"}
                         </a>
                       </h4>
@@ -799,7 +799,7 @@ export default function PageIndex2Dark() {
                     <div className={"content-box"}>
                       {" "}
                       <h4 className={"title"}>
-                        <a href={"/page-about"}>
+                        <a href={"/about"}>
                           {"Quality web designing"}
                         </a>
                       </h4>
@@ -830,7 +830,7 @@ export default function PageIndex2Dark() {
                     <div className={"content-box"}>
                       {" "}
                       <h4 className={"title"}>
-                        <a href={"/page-about"}>
+                        <a href={"/about"}>
                           {"Expert team members"}
                         </a>
                       </h4>
@@ -887,7 +887,7 @@ export default function PageIndex2Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/teamv3-1.jpg"} alt={""} />
                 </a>
               </figure>
@@ -921,7 +921,7 @@ export default function PageIndex2Dark() {
             <div className={"info-box"}>
               {" "}
               <h4 className={"name"}>
-                <a className={"text-white"} href={"/page-team-details"}>
+                <a className={"text-white"} href={"/team-details"}>
                   {"Ramit Langhua"}
                 </a>
               </h4>
@@ -944,7 +944,7 @@ export default function PageIndex2Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/teamv3-2.jpg"} alt={""} />
                 </a>
               </figure>
@@ -978,7 +978,7 @@ export default function PageIndex2Dark() {
             <div className={"info-box"}>
               {" "}
               <h4 className={"name"}>
-                <a className={"text-white"} href={"/page-team-details"}>
+                <a className={"text-white"} href={"/team-details"}>
                   {"Mohan Buwatre"}
                 </a>
               </h4>
@@ -1001,7 +1001,7 @@ export default function PageIndex2Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/teamv3-3.jpg"} alt={""} />
                 </a>
               </figure>
@@ -1035,7 +1035,7 @@ export default function PageIndex2Dark() {
             <div className={"info-box"}>
               {" "}
               <h4 className={"name"}>
-                <a className={"text-white"} href={"/page-team-details"}>
+                <a className={"text-white"} href={"/team-details"}>
                   {"Alira Sinaghe"}
                 </a>
               </h4>
@@ -1206,7 +1206,7 @@ export default function PageIndex2Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"page-pricing.htm"}>
+                <a href={"/pricing"}>
                   <img src={"images/resource/pricev3-3.jpg"} alt={""} />
                 </a>
               </figure>
@@ -1251,7 +1251,7 @@ export default function PageIndex2Dark() {
               {" "}
               <div className={"d-grid text-center"}>
                 {" "}
-                <a href={"/page-pricing"} className={"theme-btn pl-40 pr-40"}>
+                <a href={"/pricing"} className={"theme-btn pl-40 pr-40"}>
                   {"Choose Your Plan"}
                 </a>
                 {" "}
@@ -1283,7 +1283,7 @@ export default function PageIndex2Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"page-pricing.htm"}>
+                <a href={"/pricing"}>
                   <img src={"images/resource/pricev3-2.jpg"} alt={""} />
                 </a>
               </figure>
@@ -1328,7 +1328,7 @@ export default function PageIndex2Dark() {
               {" "}
               <div className={"d-grid text-center"}>
                 {" "}
-                <a href={"/page-pricing"} className={"theme-btn pl-40 pr-40"}>
+                <a href={"/pricing"} className={"theme-btn pl-40 pr-40"}>
                   {"Choose Your Plan"}
                 </a>
                 {" "}
@@ -1360,7 +1360,7 @@ export default function PageIndex2Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"page-pricing.htm"}>
+                <a href={"/pricing"}>
                   <img src={"images/resource/pricev3-1.jpg"} alt={""} />
                 </a>
               </figure>
@@ -1405,7 +1405,7 @@ export default function PageIndex2Dark() {
               {" "}
               <div className={"d-grid text-center"}>
                 {" "}
-                <a href={"/page-pricing"} className={"theme-btn pl-40 pr-40"}>
+                <a href={"/pricing"} className={"theme-btn pl-40 pr-40"}>
                   {"Choose Your Plan"}
                 </a>
                 {" "}
@@ -1840,7 +1840,7 @@ export default function PageIndex2Dark() {
           {"Started Your Project "}
         </h2>
         {" "}
-        <a href={"/page-about"} className={"theme-btn2"}>
+        <a href={"/about"} className={"theme-btn2"}>
           {"Dicover More"}
         </a>
         {" "}

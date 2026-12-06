@@ -339,7 +339,7 @@ export default function PagePageProjectDetails() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -372,7 +372,7 @@ export default function PagePageProjectDetails() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -405,7 +405,7 @@ export default function PagePageProjectDetails() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -438,7 +438,7 @@ export default function PagePageProjectDetails() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -471,7 +471,7 @@ export default function PagePageProjectDetails() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -504,7 +504,7 @@ export default function PagePageProjectDetails() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}

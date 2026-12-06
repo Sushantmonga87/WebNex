@@ -103,7 +103,7 @@ export default function PagePagePricing() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"page-pricing.htm"}>
+                <a href={"/pricing"}>
                   <img src={"images/resource/pricev3-3.jpg"} alt={""} />
                 </a>
               </figure>
@@ -148,7 +148,7 @@ export default function PagePagePricing() {
               {" "}
               <div className={"d-grid"}>
                 {" "}
-                <a href={"/page-pricing"} className={"theme-btn"}>
+                <a href={"/pricing"} className={"theme-btn"}>
                   {"Choose Your Plan"}
                 </a>
                 {" "}
@@ -180,7 +180,7 @@ export default function PagePagePricing() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"page-pricing.htm"}>
+                <a href={"/pricing"}>
                   <img src={"images/resource/pricev3-2.jpg"} alt={""} />
                 </a>
               </figure>
@@ -225,7 +225,7 @@ export default function PagePagePricing() {
               {" "}
               <div className={"d-grid"}>
                 {" "}
-                <a href={"/page-pricing"} className={"theme-btn"}>
+                <a href={"/pricing"} className={"theme-btn"}>
                   {"Choose Your Plan"}
                 </a>
                 {" "}
@@ -257,7 +257,7 @@ export default function PagePagePricing() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"page-pricing.htm"}>
+                <a href={"/pricing"}>
                   <img src={"images/resource/pricev3-1.jpg"} alt={""} />
                 </a>
               </figure>
@@ -302,7 +302,7 @@ export default function PagePagePricing() {
               {" "}
               <div className={"d-grid"}>
                 {" "}
-                <a href={"/page-pricing"} className={"theme-btn"}>
+                <a href={"/pricing"} className={"theme-btn"}>
                   {"Choose Your Plan"}
                 </a>
                 {" "}

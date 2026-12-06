@@ -81,7 +81,7 @@ export default function PageIndex3Dark() {
                 {"Your Web Development Partner"}
               </h1>
               {" "}
-              <a href={"/page-about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
+              <a href={"/about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
                 {"Discover More"}
               </a>
               {" "}
@@ -111,7 +111,7 @@ export default function PageIndex3Dark() {
                 {"Your Web Development Partner"}
               </h1>
               {" "}
-              <a href={"/page-about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
+              <a href={"/about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
                 {"Discover More"}
               </a>
               {" "}
@@ -141,7 +141,7 @@ export default function PageIndex3Dark() {
                 {"Your Web Development Partner"}
               </h1>
               {" "}
-              <a href={"/page-about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
+              <a href={"/about"} data-animation-in={"fadeInUp"} data-delay-in={"0.4"} className={"theme-btn"}>
                 {"Discover More"}
               </a>
               {" "}
@@ -173,7 +173,7 @@ export default function PageIndex3Dark() {
             <div className={"icon-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   <img src={"images/resource/service4-1.png"} alt={""} />
                 </a>
               </figure>
@@ -204,7 +204,7 @@ export default function PageIndex3Dark() {
             <div className={"icon-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   <img src={"images/resource/service4-2.png"} alt={""} />
                 </a>
               </figure>
@@ -235,7 +235,7 @@ export default function PageIndex3Dark() {
             <div className={"icon-box"}>
               {" "}
               <figure className={"image"}>
-                <a href={"/page-service-details"}>
+                <a href={"/service-details"}>
                   <img src={"images/resource/service4-3.png"} alt={""} />
                 </a>
               </figure>
@@ -280,7 +280,7 @@ export default function PageIndex3Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"/page-about"}>
+                <a href={"/about"}>
                   <img src={"images/resource/about3-1.jpg"} alt={""} />
                 </a>
               </figure>
@@ -288,7 +288,7 @@ export default function PageIndex3Dark() {
               <div className={"exp-box bounce-y"}>
                 {" "}
                 <figure className={"image"}>
-                  <a href={"/page-about"}>
+                  <a href={"/about"}>
                     <img src={"images/resource/icon3-1.jpg"} alt={""} />
                   </a>
                 </figure>
@@ -413,7 +413,7 @@ export default function PageIndex3Dark() {
             {" "}
             <div className={"btn-box"}>
               {" "}
-              <a href={"/page-about"} className={"theme-btn"}>
+              <a href={"/about"} className={"theme-btn"}>
                 {"view more"}
                 <i className={"fa fa-plus"}></i>
               </a>
@@ -491,7 +491,7 @@ export default function PageIndex3Dark() {
                 {"We combine strategy, thoughtful design, and dependable technology to deliver results."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 <i className={"fa fa-arrow-right"}></i>
                 {"view more"}
               </a>
@@ -529,7 +529,7 @@ export default function PageIndex3Dark() {
                 {"We combine strategy, thoughtful design, and dependable technology to deliver results."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 <i className={"fa fa-arrow-right"}></i>
                 {"view more"}
               </a>
@@ -567,7 +567,7 @@ export default function PageIndex3Dark() {
                 {"We combine strategy, thoughtful design, and dependable technology to deliver results."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 <i className={"fa fa-arrow-right"}></i>
                 {"view more"}
               </a>
@@ -605,7 +605,7 @@ export default function PageIndex3Dark() {
                 {"We combine strategy, thoughtful design, and dependable technology to deliver results."}
               </div>
               {" "}
-              <a href={"/page-service-details"} className={"view-more"}>
+              <a href={"/service-details"} className={"view-more"}>
                 <i className={"fa fa-arrow-right"}></i>
                 {"view more"}
               </a>
@@ -918,7 +918,7 @@ export default function PageIndex3Dark() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -951,7 +951,7 @@ export default function PageIndex3Dark() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -984,7 +984,7 @@ export default function PageIndex3Dark() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -1017,7 +1017,7 @@ export default function PageIndex3Dark() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -1050,7 +1050,7 @@ export default function PageIndex3Dark() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -1083,7 +1083,7 @@ export default function PageIndex3Dark() {
                 {"Website Development"}
               </h4>
               {" "}
-              <a href={"/page-project-details"} className={"more"}>
+              <a href={"/project-details"} className={"more"}>
                 <i className={"fa fa-arrow-right-long"}></i>
               </a>
               {" "}
@@ -1242,7 +1242,7 @@ export default function PageIndex3Dark() {
                 {"Except to obtain some advantage from it but who has any right to find."}
               </div>
               {" "}
-              <a href={"/page-about"} className={"read-more"}>
+              <a href={"/about"} className={"read-more"}>
                 <i className={"fa fa-angle-right"}></i>
                 {"More Details"}
               </a>
@@ -1276,7 +1276,7 @@ export default function PageIndex3Dark() {
                 {"Except to obtain some advantage from it but who has any right to find."}
               </div>
               {" "}
-              <a href={"/page-about"} className={"read-more"}>
+              <a href={"/about"} className={"read-more"}>
                 <i className={"fa fa-angle-right"}></i>
                 {"More Details"}
               </a>
@@ -1310,7 +1310,7 @@ export default function PageIndex3Dark() {
                 {"Except to obtain some advantage from it but who has any right to find."}
               </div>
               {" "}
-              <a href={"/page-about"} className={"read-more"}>
+              <a href={"/about"} className={"read-more"}>
                 <i className={"fa fa-angle-right"}></i>
                 {"More Details"}
               </a>
@@ -1478,7 +1478,7 @@ export default function PageIndex3Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/team3-1.jpg"} alt={""} />
                 </a>
               </figure>
@@ -1510,7 +1510,7 @@ export default function PageIndex3Dark() {
             <div className={"info-box"}>
               {" "}
               <h6 className={"name"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   {"Harry William"}
                 </a>
               </h6>
@@ -1533,7 +1533,7 @@ export default function PageIndex3Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/team3-2.jpg"} alt={""} />
                 </a>
               </figure>
@@ -1565,7 +1565,7 @@ export default function PageIndex3Dark() {
             <div className={"info-box"}>
               {" "}
               <h6 className={"name"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   {"Harry Michael"}
                 </a>
               </h6>
@@ -1588,7 +1588,7 @@ export default function PageIndex3Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/team3-3.jpg"} alt={""} />
                 </a>
               </figure>
@@ -1620,7 +1620,7 @@ export default function PageIndex3Dark() {
             <div className={"info-box"}>
               {" "}
               <h6 className={"name"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   {"Harry Martin"}
                 </a>
               </h6>
@@ -1643,7 +1643,7 @@ export default function PageIndex3Dark() {
             <div className={"image-box"}>
               {" "}
               <figure className={"image overlay-anim"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   <img src={"images/resource/team3-4.jpg"} alt={""} />
                 </a>
               </figure>
@@ -1675,7 +1675,7 @@ export default function PageIndex3Dark() {
             <div className={"info-box"}>
               {" "}
               <h6 className={"name"}>
-                <a href={"/page-team-details"}>
+                <a href={"/team-details"}>
                   {"Kavin Joshua"}
                 </a>
               </h6>

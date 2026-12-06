@@ -8,15 +8,20 @@ const routeAliases = {
 };
 
 function cleanPathname(pathname) {
-  const cleanedPathname = pathname.replace(/\.html$/i, '');
+  const cleanedPathname = pathname.replace(/\.html?$/i, '');
   const normalizedPathname = cleanedPathname === '/index' || !cleanedPathname ? '/' : cleanedPathname;
-  return routeAliases[normalizedPathname] ?? normalizedPathname;
+  const slug = normalizedPathname.split('/').filter(Boolean).pop();
+  const canonicalPathname = slug?.startsWith('page-')
+    ? normalizedPathname.replace(/page-([^/]+)(\/?)$/, '$1$2')
+    : normalizedPathname;
+  return routeAliases[canonicalPathname] ?? canonicalPathname;
 }
 
 function getPageLoader(pathname) {
   const slug = pathname.split('/').filter(Boolean).pop() || 'index';
   const filename = slug === 'index-4-single' ? 'index-4-singe' : slug;
   return legacyPages[`./legacy/${filename}.jsx`]
+    ?? legacyPages[`./legacy/page-${filename}.jsx`]
     ?? legacyPages['./legacy/page-404.jsx'];
 }
 

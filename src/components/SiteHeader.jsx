@@ -114,9 +114,9 @@ export default function SiteHeader() {
               {" "}
               <ul className={"navigation"}>
                 <li><a href={"/"}>Home</a></li>
-                <li><a href={"/page-about"}>About</a></li>
-                <li><a href={"/page-projects"}>Projects</a></li>
-                <li><a href={"/page-services"}>Services</a></li>
+                <li><a href={"/about"}>About</a></li>
+                <li><a href={"/projects"}>Projects</a></li>
+                <li><a href={"/services"}>Services</a></li>
                 <li><a href={"/news-grid"}>Blogs</a></li>
               </ul>
               {" "}
@@ -137,7 +137,7 @@ export default function SiteHeader() {
             {" "}
             <div className={"btn"}>
               {" "}
-              <a href={"/page-contact"} className={"theme-btn"}>
+              <a href={"/contact"} className={"theme-btn"}>
                 {"Contact Us"}
               </a>
               {" "}
@@ -346,7 +346,7 @@ export default function SiteHeader() {
               <i className={"fa fa-bars"}></i>
               {" "}
             </div>
-            <a href={"/page-contact"} className={"sticky-contact-btn"}>
+            <a href={"/contact"} className={"sticky-contact-btn"}>
               {"Contact Us"}
             </a>
             {" "}
