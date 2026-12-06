@@ -96,8 +96,12 @@ export default function SiteHeader() {
           <div className={"logo-box"}>
             {" "}
             <div className={"logo"}>
-              <a href={"/"}>
-                <img src={"images/webnex-logo.svg"} alt={""} title={"WebNex"} />
+              <a href={"/"} className={"site-brand"}>
+                <picture className={"site-brand-mark"}>
+                  <source media={"(max-width: 767.98px)"} srcSet={"images/Bold%20Orange%20Loop%20Logo.webp"} />
+                  <img src={"images/Bold%20White%20Loop%20Logo%20on%20Black.webp"} alt={""} />
+                </picture>
+                <span className={"site-brand-name"}>WebNex</span>
               </a>
             </div>
             {" "}
@@ -164,8 +168,9 @@ export default function SiteHeader() {
         <div className={"upper-box"}>
           {" "}
           <div className={"nav-logo"}>
-            <a href={"/"}>
-              <img src={"images/webnex-logo.svg"} alt={""} title={""} />
+            <a href={"/"} className={"site-brand"}>
+              <img className={"site-brand-mark"} src={"images/Bold%20White%20Loop%20Logo%20on%20Black.webp"} alt={""} />
+              <span className={"site-brand-name"}>WebNex</span>
             </a>
           </div>
           {" "}
@@ -310,8 +315,9 @@ export default function SiteHeader() {
           {" "}
           <div className={"logo"}>
             {" "}
-            <a href={"/"} title={""}>
-              <img src={"images/webnex-logo.svg"} alt={""} title={""} />
+            <a href={"/"} className={"site-brand"} title={""}>
+              <img className={"site-brand-mark"} src={"images/Bold%20Orange%20Loop%20Logo.webp"} alt={""} />
+              <span className={"site-brand-name"}>WebNex</span>
             </a>
             {" "}
           </div>
