@@ -109,7 +109,7 @@ export default function SiteHeader() {
             <nav className={"nav main-menu"}>
               {" "}
               <ul className={"navigation"}>
-                <li><a href={"/"}>Home page 1</a></li>
+                <li><a href={"/"}>Home</a></li>
                 <li><a href={"/page-about"}>About</a></li>
                 <li><a href={"/page-projects"}>Projects</a></li>
                 <li><a href={"/page-services"}>Services</a></li>
@@ -340,6 +340,9 @@ export default function SiteHeader() {
               <i className={"fa fa-bars"}></i>
               {" "}
             </div>
+            <a href={"/page-contact"} className={"sticky-contact-btn"}>
+              {"Contact Us"}
+            </a>
             {" "}
           </div>
           {" "}
