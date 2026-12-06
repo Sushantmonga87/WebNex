@@ -16268,4 +16268,14 @@ Sidebar
   .header-style-three.v1 .header-top {
     display: none;
   }
+  .header-style-three.v1 .header-lower {
+    background-color: #16171a;
+  }
+  .header-style-three.v1 .header-lower::before,
+  .header-style-three.v1 .header-lower .main-box .logo-box {
+    background: transparent;
+  }
+  .header-style-three.v1 .header-lower .mobile-nav-toggler {
+    color: #fff;
+  }
 }
