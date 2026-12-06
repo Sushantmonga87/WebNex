@@ -7,7 +7,6 @@ const routeAliases = {
   '/shop-details': '/shop-product-details',
 };
 
-
 function cleanPathname(pathname) {
   const cleanedPathname = pathname.replace(/\.html?$/i, '');
   const normalizedPathname = cleanedPathname === '/index' || !cleanedPathname ? '/' : cleanedPathname;
