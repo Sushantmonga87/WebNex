@@ -1,5 +1,6 @@
 import SiteHeader from "../components/SiteHeader.jsx";
 import SiteFooter from "../components/SiteFooter.jsx";
+import TeamMemberCards from "../components/TeamMemberCards.jsx";
 
 export const pageTitle = "WebNex - Web Development & Digital Marketing";
 export const pageDirection = "ltr";
@@ -65,7 +66,7 @@ export default function PagePageTeam() {
         </ul>
         {" "}
         <h1 className={"title"}>
-          {"Team Grid"}
+          {"Team"}
         </h1>
         {" "}
       </div>
@@ -79,180 +80,13 @@ export default function PagePageTeam() {
   <section className={"team-section-three"}>
     {" "}
     <div className={"auto-container"}>
+      <div className={"sec-title-three text-center"}>
+        <span className={"sub-title"}>{"Meet the team behind WebNex"}</span>
+        <h2>{"Meet Our Expert Team"}</h2>
+      </div>
       {" "}
       <div className={"row"}>
-        {" "}
-        {" "}
-        <div className={"team-block-three col-lg-4 col-md-6 wow fadeInUp"}>
-          {" "}
-          <div className={"inner-box"}>
-            {" "}
-            <div className={"image-box"}>
-              {" "}
-              <figure className={"image"}>
-                <a href={"/team-details"}>
-                  <img src={"images/resource/teamv3-1.jpg"} alt={""} />
-                </a>
-              </figure>
-              {" "}
-              <div className={"social-links"}>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-twitter"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-facebook-f"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-google-plus-g"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fa-brands fa-pinterest-p"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fa fa-wifi"}></i>
-                </a>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-            <div className={"info-box"}>
-              {" "}
-              <h4 className={"name"}>
-                <a href={"/team-details"}>
-                  {"Ramit Langhua"}
-                </a>
-              </h4>
-              {" "}
-              <span className={"designation"}>
-                {"Founder"}
-              </span>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-        </div>
-        {" "}
-        {" "}
-        <div className={"team-block-three col-lg-4 col-md-6 wow fadeInUp"} data-wow-delay={"300ms"}>
-          {" "}
-          <div className={"inner-box"}>
-            {" "}
-            <div className={"image-box"}>
-              {" "}
-              <figure className={"image"}>
-                <a href={"/team-details"}>
-                  <img src={"images/resource/teamv3-2.jpg"} alt={""} />
-                </a>
-              </figure>
-              {" "}
-              <div className={"social-links"}>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-twitter"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-facebook-f"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-google-plus-g"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fa-brands fa-pinterest-p"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fa fa-wifi"}></i>
-                </a>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-            <div className={"info-box"}>
-              {" "}
-              <h4 className={"name"}>
-                <a href={"/team-details"}>
-                  {"Mohan Buwatre"}
-                </a>
-              </h4>
-              {" "}
-              <span className={"designation"}>
-                {"Developer"}
-              </span>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-        </div>
-        {" "}
-        {" "}
-        <div className={"team-block-three col-lg-4 col-md-6 wow fadeInUp"} data-wow-delay={"600ms"}>
-          {" "}
-          <div className={"inner-box"}>
-            {" "}
-            <div className={"image-box"}>
-              {" "}
-              <figure className={"image"}>
-                <a href={"/team-details"}>
-                  <img src={"images/resource/teamv3-3.jpg"} alt={""} />
-                </a>
-              </figure>
-              {" "}
-              <div className={"social-links"}>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-twitter"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-facebook-f"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-google-plus-g"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fa-brands fa-pinterest-p"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fa fa-wifi"}></i>
-                </a>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-            <div className={"info-box"}>
-              {" "}
-              <h4 className={"name"}>
-                <a href={"/team-details"}>
-                  {"Alira Sinaghe"}
-                </a>
-              </h4>
-              {" "}
-              <span className={"designation"}>
-                {"Manager"}
-              </span>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-        </div>
-        {" "}
+        <TeamMemberCards />
       </div>
       {" "}
     </div>

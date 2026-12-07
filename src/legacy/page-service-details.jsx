@@ -150,23 +150,6 @@ export default function PagePageServiceDetails() {
                 </div>
                 {" "}
               </div>
-              {" "}
-              {" "}
-              <div className={"sidebar-widget service-sidebar-single mt-4"}>
-                {" "}
-                <div className={"service-sidebar-single-btn wow fadeInUp"} data-wow-delay={"0.5s"} data-wow-duration={"1200m"}>
-                  {" "}
-                  <a href={""} className={"theme-btn d-grid"}>
-                    <span className={"btn-title"}>
-                      <span className={"fas fa-file-pdf"}></span>
-                      {" download pdf file"}
-                    </span>
-                  </a>
-                  {" "}
-                </div>
-                {" "}
-              </div>
-              {" "}
             </div>
             {" "}
             {" "}

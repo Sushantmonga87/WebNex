@@ -1,5 +1,6 @@
 import SiteHeader from "../components/SiteHeader.jsx";
 import SiteFooter from "../components/SiteFooter.jsx";
+import { teamMembers } from "../teamMembers.js";
 
 export const pageTitle = "WebNex - Web Development & Digital Marketing";
 export const pageDirection = "ltr";
@@ -43,6 +44,15 @@ export const pageScripts = [
 ];
 
 export default function PagePageTeamDetails() {
+  const memberId = new URLSearchParams(window.location.search).get("member");
+  const member = memberId
+    ? teamMembers.find((teamMember) => teamMember.id === memberId)
+    : teamMembers[0];
+
+  if (!member) {
+    return <main className={"legacy-load-error"} role={"alert"}>{"Team member not found."}</main>;
+  }
+
   return (
     <>
       {" "}
@@ -75,9 +85,7 @@ export default function PagePageTeamDetails() {
           {" "}
         </ul>
         {" "}
-        <h1 className={"title"}>
-          {"Team Details"}
-        </h1>
+        <h1 className={"title"}>{member.name}</h1>
         {" "}
       </div>
       {" "}
@@ -101,9 +109,7 @@ export default function PagePageTeamDetails() {
               {" "}
               <div className={"team-details__top-img"}>
                 {" "}
-                <img src={"images/resource/team-details.jpg"} alt={""} />
-                {" "}
-                <div className={"team-details__big-text"}></div>
+                <img src={member.image} alt={member.name} />
                 {" "}
               </div>
               {" "}
@@ -117,16 +123,14 @@ export default function PagePageTeamDetails() {
               {" "}
               <div className={"team-details__top-content"}>
                 {" "}
-                <h3 className={"team-details__top-name"}>
-                  {"Aleesha Brown"}
-                </h3>
+                <h3 className={"team-details__top-name"}>{member.name}</h3>
                 {" "}
                 <p className={"team-details__top-title"}>
-                  {"Managing Director & CEO"}
+                  {member.designation}
                 </p>
                 {" "}
                 <p className={"team-details__top-text-1"}>
-                  {"I help my clients stand out and they help me grow."}
+                  {`${member.name} is WebNex's ${member.designation}.`}
                 </p>
                 {" "}
                 <div className={"team-details-contact mb-30"}>
@@ -136,23 +140,7 @@ export default function PagePageTeamDetails() {
                   </h5>
                   {" "}
                   <div className={""}>
-                    <span>
-                      {"work.webnex@gmail.com"}
-                    </span>
-                  </div>
-                  {" "}
-                </div>
-                {" "}
-                <div className={"team-details-contact mb-30"}>
-                  {" "}
-                  <h5 className={"mb-0"}>
-                    {"Phone Number"}
-                  </h5>
-                  {" "}
-                  <div className={""}>
-                    <span>
-                      {"9206226635"}
-                    </span>
+                    <a href={`mailto:${member.email}`}>{member.email}</a>
                   </div>
                   {" "}
                 </div>
@@ -164,127 +152,23 @@ export default function PagePageTeamDetails() {
                   </h5>
                   {" "}
                   <div className={""}>
-                    <span>
-                      {"www.yourdomain.com"}
-                    </span>
+                    <a href={member.portfolio} target={"_blank"} rel={"noopener noreferrer"}>{member.portfolio}</a>
                   </div>
                   {" "}
                 </div>
                 {" "}
                 <div className={"team-details__social"}>
-                  {" "}
-                  <a href={"#"}>
-                    <i className={"fab fa-twitter"}></i>
-                  </a>
-                  {" "}
-                  <a href={"#"}>
-                    <i className={"fab fa-facebook"}></i>
-                  </a>
-                  {" "}
-                  <a href={"#"}>
-                    <i className={"fab fa-pinterest-p"}></i>
-                  </a>
-                  {" "}
-                  <a href={"#"}>
-                    <i className={"fab fa-instagram"}></i>
-                  </a>
-                  {" "}
-                </div>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-        </div>
-        {" "}
-      </div>
-      {" "}
-      <div className={"team-details__bottom pt-100"}>
-        {" "}
-        <div className={"row"}>
-          {" "}
-          <div className={"col-xl-6 col-lg-6"}>
-            {" "}
-            <div className={"team-details__bottom-left"}>
-              {" "}
-              <h4 className={"team-details__bottom-left-title"}>
-                {"Personal Experience"}
-              </h4>
-              {" "}
-              <p className={"team-details__bottom-left-text"}>
-                {"From strategy and design to development and ongoing support, we create digital solutions that help your business work smarter and grow online."}
-              </p>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          <div className={"col-xl-6 col-lg-6"}>
-            {" "}
-            <div className={"team-details__bottom-right"}>
-              {" "}
-              <div className={"team-details__progress"}>
-                {" "}
-                <div className={"team-details__progress-single"}>
-                  {" "}
-                  <h4 className={"team-details__progress-title"}>
-                    {"Tecnology"}
-                  </h4>
-                  {" "}
-                  <div className={"bar"}>
-                    {" "}
-                    <div className={"bar-inner count-bar"} data-percent={"90%"}>
-                      {" "}
-                      <div className={"count-text"}>
-                        {"90%"}
-                      </div>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                </div>
-                {" "}
-                <div className={"team-details__progress-single"}>
-                  {" "}
-                  <h4 className={"team-details__progress-title"}>
-                    {"Marketing"}
-                  </h4>
-                  {" "}
-                  <div className={"bar"}>
-                    {" "}
-                    <div className={"bar-inner count-bar"} data-percent={"80%"}>
-                      {" "}
-                      <div className={"count-text"}>
-                        {"80%"}
-                      </div>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                </div>
-                {" "}
-                <div className={"team-details__progress-single"}>
-                  {" "}
-                  <h4 className={"team-details__progress-title"}>
-                    {"Business"}
-                  </h4>
-                  {" "}
-                  <div className={"bar marb-0"}>
-                    {" "}
-                    <div className={"bar-inner count-bar"} data-percent={"75%"}>
-                      {" "}
-                      <div className={"count-text"}>
-                        {"75%"}
-                      </div>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
+                  {member.links.map((link) => (
+                    <a
+                      href={link.href}
+                      target={link.external ? "_blank" : undefined}
+                      rel={link.external ? "noopener noreferrer" : undefined}
+                      aria-label={`${member.name} ${link.label}`}
+                      key={link.label}
+                    >
+                      <i className={link.icon}></i>
+                    </a>
+                  ))}
                 </div>
                 {" "}
               </div>
