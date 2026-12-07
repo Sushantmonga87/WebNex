@@ -1,3 +1,4 @@
+import { useState } from "react";
 import SiteHeader from "../components/SiteHeader.jsx";
 import SiteFooter from "../components/SiteFooter.jsx";
 import { teamMembers } from "../teamMembers.js";
@@ -32,22 +33,47 @@ export const pageScripts = [
   {
     "src": "js/script.js"
   },
-  {
-    "src": "js/jquery.validate.min.js"
-  },
-  {
-    "src": "js/jquery.form.min.js"
-  },
-  {
-    "code": "\r\n\t(function($) {\r\n\t\t$(\"#contact_form\").validate({\r\n\t\t\tsubmitHandler: function(form) {\r\n\t\t\t\tvar form_btn = $(form).find('button[type=\"submit\"]');\r\n\t\t\t\tvar form_result_div = '#form-result';\r\n\t\t\t\t$(form_result_div).remove();\r\n\t\t\t\tform_btn.before('<div id=\"form-result\" class=\"alert alert-success\" role=\"alert\" style=\"display: none;\"></div>');\r\n\t\t\t\tvar form_btn_old_msg = form_btn.html();\r\n\t\t\t\tform_btn.html(form_btn.prop('disabled', true).data(\"loading-text\"));\r\n\t\t\t\t$(form).ajaxSubmit({\r\n\t\t\t\t\tdataType:  'json',\r\n\t\t\t\t\tsuccess: function(data) {\r\n\t\t\t\t\t\tif( data.status == 'true' ) {\r\n\t\t\t\t\t\t\t$(form).find('.form-control').val('');\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tform_btn.prop('disabled', false).html(form_btn_old_msg);\r\n\t\t\t\t\t\t$(form_result_div).html(data.message).fadeIn('slow');\r\n\t\t\t\t\t\tsetTimeout(function(){ $(form_result_div).fadeOut('slow') }, 6000);\r\n\t\t\t\t\t}\r\n\t\t\t\t});\r\n\t\t\t}\r\n\t\t});\r\n\t})(jQuery);\r\n"
-  }
 ];
 
 export default function PagePageTeamDetails() {
+  const [result, setResult] = useState(null);
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const memberId = new URLSearchParams(window.location.search).get("member");
   const member = memberId
     ? teamMembers.find((teamMember) => teamMember.id === memberId)
     : teamMembers[0];
+
+  const onSubmit = async (event) => {
+    event.preventDefault();
+    setIsSubmitting(true);
+    setResult(null);
+
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+    formData.append("access_key", "9d0d0ba0-4134-48dc-9bee-487287053488");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData,
+      });
+      const data = await response.json();
+
+      if (!response.ok || !data.success) {
+        throw new Error(data.message || "Unable to send your message. Please try again.");
+      }
+
+      form.reset();
+      setResult({ success: true, message: "Your message has been sent successfully." });
+    } catch (error) {
+      setResult({
+        success: false,
+        message: error.message || "Unable to send your message. Please try again.",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
 
   if (!member) {
     return <main className={"legacy-load-error"} role={"alert"}>{"Team member not found."}</main>;
@@ -212,7 +238,13 @@ export default function PagePageTeamDetails() {
         <div className={"col-lg-8"}>
           {" "}
           {" "}
-          <form id={"contact_form"} name={"contact_form"} className={""} action={"includes/sendmail.php"} method={"post"}>
+          <form
+            id={"team-contact-form"}
+            name={"team-contact-form"}
+            className={""}
+            onSubmit={onSubmit}
+            onReset={() => setResult(null)}
+          >
             {" "}
             <div className={"row"}>
               {" "}
@@ -220,7 +252,7 @@ export default function PagePageTeamDetails() {
                 {" "}
                 <div className={"mb-3"}>
                   {" "}
-                  <input name={"form_name"} className={"form-control"} type={"text"} placeholder={"Enter Name"} />
+                  <input name={"name"} className={"form-control"} type={"text"} placeholder={"Enter Name"} required />
                   {" "}
                 </div>
                 {" "}
@@ -230,7 +262,7 @@ export default function PagePageTeamDetails() {
                 {" "}
                 <div className={"mb-3"}>
                   {" "}
-                  <input name={"form_email"} className={"form-control required email"} type={"email"} placeholder={"Enter Email"} />
+                  <input name={"email"} className={"form-control required email"} type={"email"} placeholder={"Enter Email"} required />
                   {" "}
                 </div>
                 {" "}
@@ -244,7 +276,7 @@ export default function PagePageTeamDetails() {
                 {" "}
                 <div className={"mb-3"}>
                   {" "}
-                  <input name={"form_subject"} className={"form-control required"} type={"text"} placeholder={"Enter Subject"} />
+                  <input name={"subject"} className={"form-control required"} type={"text"} placeholder={"Enter Subject"} required />
                   {" "}
                 </div>
                 {" "}
@@ -254,7 +286,7 @@ export default function PagePageTeamDetails() {
                 {" "}
                 <div className={"mb-3"}>
                   {" "}
-                  <input name={"form_phone"} className={"form-control"} type={"text"} placeholder={"Enter Phone"} />
+                  <input name={"phone"} className={"form-control"} type={"tel"} placeholder={"Enter Phone"} />
                   {" "}
                 </div>
                 {" "}
@@ -264,27 +296,36 @@ export default function PagePageTeamDetails() {
             {" "}
             <div className={"mb-3"}>
               {" "}
-              <textarea name={"form_message"} className={"form-control required"} rows={"5"} placeholder={"Enter Message"}></textarea>
+              <textarea name={"message"} className={"form-control required"} rows={"5"} placeholder={"Enter Message"} required></textarea>
               {" "}
             </div>
             {" "}
             <div className={"mb-3 text-center"}>
               {" "}
-              <input name={"form_botcheck"} className={"form-control"} type={"hidden"} defaultValue={""} />
+              <input name={"botcheck"} className={"form-control"} type={"checkbox"} style={{ display: "none" }} tabIndex={-1} autoComplete={"off"} />
               {" "}
-              <button type={"submit"} className={"theme-btn btn-style-one"} data-loading-text={"Please wait..."}>
+              <button type={"submit"} className={"theme-btn btn-style-one"} disabled={isSubmitting}>
                 <span className={"btn-title"}>
-                  {"Send message"}
+                  {isSubmitting ? "Sending..." : "Send message"}
                 </span>
               </button>
               {" "}
-              <button type={"reset"} className={"theme-btn btn-style-one"}>
+              <button type={"reset"} className={"theme-btn btn-style-one"} disabled={isSubmitting}>
                 <span className={"btn-title"}>
                   {"Reset"}
                 </span>
               </button>
               {" "}
             </div>
+            {result && (
+              <p
+                className={`alert ${result.success ? "alert-success" : "alert-danger"} mt-3`}
+                role={result.success ? "status" : "alert"}
+                aria-live={result.success ? "polite" : "assertive"}
+              >
+                {result.message}
+              </p>
+            )}
             {" "}
           </form>
           {" "}

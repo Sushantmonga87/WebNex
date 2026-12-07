@@ -20,6 +20,24 @@
   }
 }
 
+@media (min-width: 1200px) {
+  .legacy-page .main-header.header-style-three.v1 .header-lower .main-menu .navigation > li {
+    margin-right: clamp(28px, 2.8vw, 60px);
+  }
+
+  .legacy-page .main-header.header-style-three.v1 .header-lower .main-menu .navigation > li:last-child {
+    margin-right: 0;
+  }
+
+  .legacy-page .main-header.header-style-three.v1 .sticky-header .main-menu .navigation > li {
+    margin-left: 68px;
+  }
+
+  .legacy-page .main-header.header-style-three.v1 .sticky-header .sticky-contact-btn {
+    margin-left: 48px;
+  }
+}
+
 .legacy-page .clients-section,
 .legacy-page .clients-section-two,
 .legacy-page .clients-section-five {
