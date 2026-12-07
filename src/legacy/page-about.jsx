@@ -572,30 +572,26 @@ export default function PagePageAbout() {
               {" "}
               <figure className={"image"}>
                 <a href={"/team-details"}>
-                  <img src={sushantPhoto} alt={"Sushant"} />
+                  <img src={sushantPhoto} alt={"Sushant Monga"} />
                 </a>
               </figure>
               {" "}
               <div className={"social-links"}>
                 {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-twitter"}></i>
+                <a href={"https://www.instagram.com/sushant_monga/"} target={"_blank"} rel={"noopener noreferrer"} aria-label={"Sushant Monga on Instagram"}>
+                  <i className={"fab fa-instagram"}></i>
                 </a>
                 {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-facebook-f"}></i>
+                <a href={"https://www.linkedin.com/in/sushant-monga-8a757b227/"} target={"_blank"} rel={"noopener noreferrer"} aria-label={"Sushant Monga on LinkedIn"}>
+                  <i className={"fab fa-linkedin-in"}></i>
                 </a>
                 {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-google-plus-g"}></i>
+                <a href={"https://sushantmonga.in/"} target={"_blank"} rel={"noopener noreferrer"} aria-label={"Sushant Monga portfolio"}>
+                  <i className={"fa fa-globe"}></i>
                 </a>
                 {" "}
-                <a href={"#"}>
-                  <i className={"fa-brands fa-pinterest-p"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fa fa-wifi"}></i>
+                <a href={"mailto:sushantmonga87@gmail.com"} aria-label={"Email Sushant Monga"}>
+                  <i className={"fa fa-envelope"}></i>
                 </a>
                 {" "}
               </div>
@@ -606,12 +602,12 @@ export default function PagePageAbout() {
               {" "}
               <h4 className={"name"}>
                 <a href={"/team-details"}>
-                  {"Sushant"}
+                  {"Sushant Monga"}
                 </a>
               </h4>
               {" "}
               <span className={"designation"}>
-                {"Founder"}
+                {"Co-founder and CEO"}
               </span>
               {" "}
             </div>
@@ -629,30 +625,26 @@ export default function PagePageAbout() {
               {" "}
               <figure className={"image"}>
                 <a href={"/team-details"}>
-                  <img src={taranPhoto} alt={"Taran"} />
+                  <img src={taranPhoto} alt={"Taranveer Singh"} />
                 </a>
               </figure>
               {" "}
               <div className={"social-links"}>
                 {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-twitter"}></i>
+                <a href={"https://www.instagram.com/veer.sidhu_/"} target={"_blank"} rel={"noopener noreferrer"} aria-label={"Taranveer Singh on Instagram"}>
+                  <i className={"fab fa-instagram"}></i>
                 </a>
                 {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-facebook-f"}></i>
+                <a href={"https://www.linkedin.com/in/taranveer-singh-2445871b6/"} target={"_blank"} rel={"noopener noreferrer"} aria-label={"Taranveer Singh on LinkedIn"}>
+                  <i className={"fab fa-linkedin-in"}></i>
                 </a>
                 {" "}
-                <a href={"#"}>
-                  <i className={"fab fa-google-plus-g"}></i>
+                <a href={"https://taranveer.in/"} target={"_blank"} rel={"noopener noreferrer"} aria-label={"Taranveer Singh portfolio"}>
+                  <i className={"fa fa-globe"}></i>
                 </a>
                 {" "}
-                <a href={"#"}>
-                  <i className={"fa-brands fa-pinterest-p"}></i>
-                </a>
-                {" "}
-                <a href={"#"}>
-                  <i className={"fa fa-wifi"}></i>
+                <a href={"mailto:staranveer178@gmail.com"} aria-label={"Email Taranveer Singh"}>
+                  <i className={"fa fa-envelope"}></i>
                 </a>
                 {" "}
               </div>
@@ -663,12 +655,12 @@ export default function PagePageAbout() {
               {" "}
               <h4 className={"name"}>
                 <a href={"/team-details"}>
-                  {"Taran"}
+                  {"Taranveer Singh"}
                 </a>
               </h4>
               {" "}
               <span className={"designation"}>
-                {"Developer"}
+                {"Co-founder and CTO"}
               </span>
               {" "}
             </div>
