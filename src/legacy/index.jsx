@@ -1,5 +1,6 @@
 import SiteHeader from "../components/SiteHeader.jsx";
 import SiteFooter from "../components/SiteFooter.jsx";
+import { projects } from "../projects.js";
 
 export const pageTitle = "WebNex - Web Development & Digital Marketing | Home Page 01";
 export const pageDirection = "ltr";
@@ -722,7 +723,7 @@ export default function PageIndex() {
   {" "}
   {" "}
   {" "}
-  <section className={"project-section"}>
+  <section className={"project-section home-project-showcase"}>
     {" "}
     <div className={"auto-container"}>
       {" "}
@@ -738,304 +739,39 @@ export default function PageIndex() {
       {" "}
       <div className={"outer-box"}>
         {" "}
-        <div className={"row project-slider-v1"}>
-          {" "}
-          {" "}
-          <div className={"project-block col-lg-3 col-md-6 wow fadeInUp"}>
-            {" "}
-            <div className={"inner-box"}>
-              {" "}
-              <div className={"hover-lines"}></div>
-              {" "}
-              <div className={"image-box"}>
-                {" "}
-                <figure className={"image"}>
-                  <img src={"images/resource/projectv1-1.jpg"} alt={""} />
-                </figure>
-                {" "}
-                <div className={"content-box"}>
-                  {" "}
-                  <span>
-                    {"Branding"}
-                  </span>
-                  {" "}
-                  <h4 className={"title"}>
-                    <a href={"/project-details"}>
-                      {"App integration"}
-                    </a>
-                  </h4>
-                  {" "}
-                  <a href={"/project-details"} className={"arrow-btn"}>
-                    <i className={"fa-solid fa-arrow-right"}></i>
-                  </a>
-                  {" "}
+        <div className={"row project-slider-v1 home-project-slider-v1"}>
+          {projects.map((project, index) => {
+            const projectDetailsUrl = `/project-details?project=${project.id}`;
+            return (
+              <div
+                className={"project-block col-lg-6 col-md-6 wow fadeInUp"}
+                key={project.id}
+                data-wow-delay={`${index * 200}ms`}
+              >
+                <div className={"inner-box"}>
+                  <div className={"hover-lines"}></div>
+                  <div className={"image-box"}>
+                    <figure className={"image"}>
+                      <img src={project.image} alt={project.imageAlt} />
+                    </figure>
+                    <div className={"content-box"}>
+                      <span>{project.category}</span>
+                      <h4 className={"title"}>
+                        <a href={projectDetailsUrl}>{project.name}</a>
+                      </h4>
+                      <a
+                        href={projectDetailsUrl}
+                        className={"arrow-btn"}
+                        aria-label={`View ${project.name} project details`}
+                      >
+                        <i className={"fa-solid fa-arrow-right"}></i>
+                      </a>
+                    </div>
+                  </div>
                 </div>
-                {" "}
               </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          {" "}
-          <div className={"project-block col-lg-3 col-md-6 wow fadeInUp"} data-wow-delay={"200ms"}>
-            {" "}
-            <div className={"inner-box"}>
-              {" "}
-              <div className={"hover-lines"}></div>
-              {" "}
-              <div className={"image-box"}>
-                {" "}
-                <figure className={"image"}>
-                  <img src={"images/resource/projectv1-2.jpg"} alt={""} />
-                </figure>
-                {" "}
-                <div className={"content-box"}>
-                  {" "}
-                  <span>
-                    {"Branding"}
-                  </span>
-                  {" "}
-                  <h4 className={"title"}>
-                    <a href={"/project-details"}>
-                      {"App integration"}
-                    </a>
-                  </h4>
-                  {" "}
-                  <a href={"/project-details"} className={"arrow-btn"}>
-                    <i className={"fa-solid fa-arrow-right"}></i>
-                  </a>
-                  {" "}
-                </div>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          {" "}
-          <div className={"project-block col-lg-3 col-md-6 wow fadeInUp"} data-wow-delay={"400ms"}>
-            {" "}
-            <div className={"inner-box"}>
-              {" "}
-              <div className={"hover-lines"}></div>
-              {" "}
-              <div className={"image-box"}>
-                {" "}
-                <figure className={"image"}>
-                  <img src={"images/resource/projectv1-3.jpg"} alt={""} />
-                </figure>
-                {" "}
-                <div className={"content-box"}>
-                  {" "}
-                  <span>
-                    {"Branding"}
-                  </span>
-                  {" "}
-                  <h4 className={"title"}>
-                    <a href={"/project-details"}>
-                      {"App integration"}
-                    </a>
-                  </h4>
-                  {" "}
-                  <a href={"/project-details"} className={"arrow-btn"}>
-                    <i className={"fa-solid fa-arrow-right"}></i>
-                  </a>
-                  {" "}
-                </div>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          {" "}
-          <div className={"project-block col-lg-3 col-md-6 wow fadeInUp"} data-wow-delay={"600ms"}>
-            {" "}
-            <div className={"inner-box"}>
-              {" "}
-              <div className={"hover-lines"}></div>
-              {" "}
-              <div className={"image-box"}>
-                {" "}
-                <figure className={"image"}>
-                  <img src={"images/resource/projectv1-4.jpg"} alt={""} />
-                </figure>
-                {" "}
-                <div className={"content-box"}>
-                  {" "}
-                  <span>
-                    {"Branding"}
-                  </span>
-                  {" "}
-                  <h4 className={"title"}>
-                    <a href={"/project-details"}>
-                      {"App integration"}
-                    </a>
-                  </h4>
-                  {" "}
-                  <a href={"/project-details"} className={"arrow-btn"}>
-                    <i className={"fa-solid fa-arrow-right"}></i>
-                  </a>
-                  {" "}
-                </div>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          {" "}
-          <div className={"project-block col-lg-3 col-md-6 wow fadeInUp"}>
-            {" "}
-            <div className={"inner-box"}>
-              {" "}
-              <div className={"hover-lines"}></div>
-              {" "}
-              <div className={"image-box"}>
-                {" "}
-                <figure className={"image"}>
-                  <img src={"images/resource/projectv1-1.jpg"} alt={""} />
-                </figure>
-                {" "}
-                <div className={"content-box"}>
-                  {" "}
-                  <span>
-                    {"Branding"}
-                  </span>
-                  {" "}
-                  <h4 className={"title"}>
-                    <a href={"/project-details"}>
-                      {"App integration"}
-                    </a>
-                  </h4>
-                  {" "}
-                  <a href={"/project-details"} className={"arrow-btn"}>
-                    <i className={"fa-solid fa-arrow-right"}></i>
-                  </a>
-                  {" "}
-                </div>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          {" "}
-          <div className={"project-block col-lg-3 col-md-6 wow fadeInUp"} data-wow-delay={"200ms"}>
-            {" "}
-            <div className={"inner-box"}>
-              {" "}
-              <div className={"hover-lines"}></div>
-              {" "}
-              <div className={"image-box"}>
-                {" "}
-                <figure className={"image"}>
-                  <img src={"images/resource/projectv1-2.jpg"} alt={""} />
-                </figure>
-                {" "}
-                <div className={"content-box"}>
-                  {" "}
-                  <span>
-                    {"Branding"}
-                  </span>
-                  {" "}
-                  <h4 className={"title"}>
-                    <a href={"/project-details"}>
-                      {"App integration"}
-                    </a>
-                  </h4>
-                  {" "}
-                  <a href={"/project-details"} className={"arrow-btn"}>
-                    <i className={"fa-solid fa-arrow-right"}></i>
-                  </a>
-                  {" "}
-                </div>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          {" "}
-          <div className={"project-block col-lg-3 col-md-6 wow fadeInUp"} data-wow-delay={"400ms"}>
-            {" "}
-            <div className={"inner-box"}>
-              {" "}
-              <div className={"hover-lines"}></div>
-              {" "}
-              <div className={"image-box"}>
-                {" "}
-                <figure className={"image"}>
-                  <img src={"images/resource/projectv1-3.jpg"} alt={""} />
-                </figure>
-                {" "}
-                <div className={"content-box"}>
-                  {" "}
-                  <span>
-                    {"Branding"}
-                  </span>
-                  {" "}
-                  <h4 className={"title"}>
-                    <a href={"/project-details"}>
-                      {"App integration"}
-                    </a>
-                  </h4>
-                  {" "}
-                  <a href={"/project-details"} className={"arrow-btn"}>
-                    <i className={"fa-solid fa-arrow-right"}></i>
-                  </a>
-                  {" "}
-                </div>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
-          {" "}
-          <div className={"project-block col-lg-3 col-md-6 wow fadeInUp"} data-wow-delay={"600ms"}>
-            {" "}
-            <div className={"inner-box"}>
-              {" "}
-              <div className={"hover-lines"}></div>
-              {" "}
-              <div className={"image-box"}>
-                {" "}
-                <figure className={"image"}>
-                  <img src={"images/resource/projectv1-4.jpg"} alt={""} />
-                </figure>
-                {" "}
-                <div className={"content-box"}>
-                  {" "}
-                  <span>
-                    {"Branding"}
-                  </span>
-                  {" "}
-                  <h4 className={"title"}>
-                    <a href={"/project-details"}>
-                      {"App integration"}
-                    </a>
-                  </h4>
-                  {" "}
-                  <a href={"/project-details"} className={"arrow-btn"}>
-                    <i className={"fa-solid fa-arrow-right"}></i>
-                  </a>
-                  {" "}
-                </div>
-                {" "}
-              </div>
-              {" "}
-            </div>
-            {" "}
-          </div>
-          {" "}
+            );
+          })}
         </div>
         {" "}
       </div>

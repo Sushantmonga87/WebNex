@@ -26,6 +26,10 @@
   display: none !important;
 }
 
+.legacy-page .project-section.home-project-showcase .outer-box {
+  margin: 0;
+}
+
 .legacy-loading {
   display: grid;
   min-height: 100vh;
