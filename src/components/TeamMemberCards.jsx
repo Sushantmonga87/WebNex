@@ -14,19 +14,21 @@ export default function TeamMemberCards() {
               <img src={member.image} alt={member.name} />
             </a>
           </figure>
-          <div className={"social-links"}>
-            {member.links.map((link) => (
-              <a
-                href={link.href}
-                target={link.external ? "_blank" : undefined}
-                rel={link.external ? "noopener noreferrer" : undefined}
-                aria-label={`${member.name} ${link.label}`}
-                key={link.label}
-              >
-                <i className={link.icon}></i>
-              </a>
-            ))}
-          </div>
+          {member.links.length > 0 && (
+            <div className={"social-links"}>
+              {member.links.map((link) => (
+                <a
+                  href={link.href}
+                  target={link.external ? "_blank" : undefined}
+                  rel={link.external ? "noopener noreferrer" : undefined}
+                  aria-label={`${member.name} ${link.label}`}
+                  key={link.label}
+                >
+                  <i className={link.icon}></i>
+                </a>
+              ))}
+            </div>
+          )}
         </div>
         <div className={"info-box"}>
           <h4 className={"name"}>

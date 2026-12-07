@@ -107,7 +107,7 @@ export default function PagePageTeamDetails() {
             {" "}
             <div className={"team-details__top-left"}>
               {" "}
-              <div className={"team-details__top-img"}>
+              <div className={`team-details__top-img${member.id === "syed-ali-rizvi" ? " team-details__top-img--portrait" : ""}`}>
                 {" "}
                 <img src={member.image} alt={member.name} />
                 {" "}
@@ -133,43 +133,45 @@ export default function PagePageTeamDetails() {
                   {`${member.name} is WebNex's ${member.designation}.`}
                 </p>
                 {" "}
-                <div className={"team-details-contact mb-30"}>
-                  {" "}
-                  <h5 className={"mb-0"}>
-                    {"Email Address"}
-                  </h5>
-                  {" "}
-                  <div className={""}>
-                    <a href={`mailto:${member.email}`}>{member.email}</a>
+                {member.email && (
+                  <div className={"team-details-contact mb-30"}>
+                    {" "}
+                    <h5 className={"mb-0"}>
+                      {"Email Address"}
+                    </h5>
+                    {" "}
+                    <div className={""}>
+                      <a href={`mailto:${member.email}`}>{member.email}</a>
+                    </div>
                   </div>
-                  {" "}
-                </div>
-                {" "}
-                <div className={"team-details-contact"}>
-                  {" "}
-                  <h5 className={"mb-0"}>
-                    {"Web Address"}
-                  </h5>
-                  {" "}
-                  <div className={""}>
-                    <a href={member.portfolio} target={"_blank"} rel={"noopener noreferrer"}>{member.portfolio}</a>
+                )}
+                {member.portfolio && (
+                  <div className={"team-details-contact"}>
+                    {" "}
+                    <h5 className={"mb-0"}>
+                      {"Web Address"}
+                    </h5>
+                    {" "}
+                    <div className={""}>
+                      <a href={member.portfolio} target={"_blank"} rel={"noopener noreferrer"}>{member.portfolio}</a>
+                    </div>
                   </div>
-                  {" "}
-                </div>
-                {" "}
-                <div className={"team-details__social"}>
-                  {member.links.map((link) => (
-                    <a
-                      href={link.href}
-                      target={link.external ? "_blank" : undefined}
-                      rel={link.external ? "noopener noreferrer" : undefined}
-                      aria-label={`${member.name} ${link.label}`}
-                      key={link.label}
-                    >
-                      <i className={link.icon}></i>
-                    </a>
-                  ))}
-                </div>
+                )}
+                {member.links.length > 0 && (
+                  <div className={"team-details__social"}>
+                    {member.links.map((link) => (
+                      <a
+                        href={link.href}
+                        target={link.external ? "_blank" : undefined}
+                        rel={link.external ? "noopener noreferrer" : undefined}
+                        aria-label={`${member.name} ${link.label}`}
+                        key={link.label}
+                      >
+                        <i className={link.icon}></i>
+                      </a>
+                    ))}
+                  </div>
+                )}
                 {" "}
               </div>
               {" "}

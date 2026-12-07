@@ -1,12 +1,13 @@
 import sushantPhoto from "../images/Sushant.jpeg";
 import taranPhoto from "../images/Taran.webp";
+import syedPhoto from "../images/Syed.jpeg";
 
 export const teamMembers = [
   {
     id: "sushant-monga",
     name: "Sushant Monga",
     image: sushantPhoto,
-    designation: "Co-founder and CEO",
+    designation: "Founder and CEO",
     email: "sushantmonga87@gmail.com",
     portfolio: "https://sushantmonga.in/",
     links: [
@@ -64,6 +65,34 @@ export const teamMembers = [
       },
       {
         href: "mailto:staranveer178@gmail.com",
+        icon: "fa fa-envelope",
+        label: "Email",
+        external: false,
+      },
+    ],
+  },
+  {
+    id: "syed-ali-rizvi",
+    name: "Syed Ali Rizvi",
+    image: syedPhoto,
+    designation: "Team Member",
+    email: "syedalirizvi16@gmail.com",
+    portfolio: "",
+    links: [
+      {
+        href: "https://www.instagram.com/syedalirizvi16/",
+        icon: "fab fa-instagram",
+        label: "Instagram",
+        external: true,
+      },
+      {
+        href: "https://www.linkedin.com/in/syed-ali-rizvi-879124235/",
+        icon: "fab fa-linkedin-in",
+        label: "LinkedIn",
+        external: true,
+      },
+      {
+        href: "mailto:syedalirizvi16@gmail.com",
         icon: "fa fa-envelope",
         label: "Email",
         external: false,

@@ -744,29 +744,26 @@ export default function PageIndex() {
             const projectDetailsUrl = `/project-details?project=${project.id}`;
             return (
               <div
-                className={"project-block col-lg-6 col-md-6 wow fadeInUp"}
+                className={"project-block project-block-three home-project-card col-lg-6 col-md-6 wow fadeInUp"}
                 key={project.id}
                 data-wow-delay={`${index * 200}ms`}
               >
                 <div className={"inner-box"}>
-                  <div className={"hover-lines"}></div>
                   <div className={"image-box"}>
-                    <figure className={"image"}>
+                    <figure className={"image overlay-anim"}>
                       <img src={project.image} alt={project.imageAlt} />
                     </figure>
-                    <div className={"content-box"}>
-                      <span>{project.category}</span>
-                      <h4 className={"title"}>
-                        <a href={projectDetailsUrl}>{project.name}</a>
-                      </h4>
-                      <a
-                        href={projectDetailsUrl}
-                        className={"arrow-btn"}
-                        aria-label={`View ${project.name} project details`}
-                      >
-                        <i className={"fa-solid fa-arrow-right"}></i>
-                      </a>
-                    </div>
+                  </div>
+                  <div className={"content-box"}>
+                    <span>{project.category}</span>
+                    <h4 className={"title"}>{project.name}</h4>
+                    <a
+                      href={projectDetailsUrl}
+                      className={"more"}
+                      aria-label={`View ${project.name} project details`}
+                    >
+                      <i className={"fa fa-arrow-right-long"}></i>
+                    </a>
                   </div>
                 </div>
               </div>
