@@ -6,9 +6,76 @@
     <meta name="theme-color" content="#111111" />
     <link rel="icon" type="image/png" href="/images/favicon.png" />
     <title>WebNex — Web Development &amp; Digital Marketing</title>
+    <style>
+      .legacy-loading {
+        position: fixed;
+        z-index: 999998;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background-color: #fff;
+      }
+
+      .legacy-loading-spinner {
+        position: relative;
+        display: grid;
+        width: 88px;
+        height: 88px;
+        place-items: center;
+      }
+
+      .legacy-loading-spinner::before {
+        position: absolute;
+        inset: 0;
+        border: 4px solid rgba(0, 0, 0, 0.12);
+        border-top-color: #ff6809;
+        border-radius: 50%;
+        content: "";
+        animation: legacy-loading-spin 1.2s linear infinite;
+      }
+
+      .legacy-loading-spinner img {
+        display: block;
+        width: 54px;
+        height: 54px;
+        object-fit: contain;
+        animation: legacy-loading-logo-pulse 1.6s ease-in-out infinite;
+      }
+
+      @keyframes legacy-loading-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes legacy-loading-logo-pulse {
+        0%,
+        100% {
+          opacity: 0.85;
+          transform: scale(0.94);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .legacy-loading-spinner::before,
+        .legacy-loading-spinner img {
+          animation: none;
+        }
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main class="legacy-loading" role="status" aria-label="Loading WebNex">
+        <span class="legacy-loading-spinner">
+          <img src="/images/Orangelogo.webp" alt="" />
+        </span>
+      </main>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

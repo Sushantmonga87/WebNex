@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import orangeLogo from '../images/Orangelogo.webp';
 import './App.css';
 
 const legacyPages = import.meta.glob('./legacy/*.jsx');
@@ -58,6 +59,8 @@ export default function App() {
 
   useEffect(() => {
     let active = true;
+    let pageDisplayTimer;
+    const loadingStartedAt = performance.timeOrigin;
     const pathname = cleanPathname(window.location.pathname);
     if (pathname !== window.location.pathname) {
       window.history.replaceState(
@@ -77,7 +80,10 @@ export default function App() {
 
     loadPage()
       .then((pageModule) => {
-        if (active) setPage(pageModule);
+        const remainingLoadingTime = Math.max(1000 - (Date.now() - loadingStartedAt), 0);
+        pageDisplayTimer = window.setTimeout(() => {
+          if (active) setPage(pageModule);
+        }, remainingLoadingTime);
       })
       .catch((error) => {
         if (active) setPageLoadError(`Unable to load page: ${error.message}`);
@@ -85,6 +91,7 @@ export default function App() {
 
     return () => {
       active = false;
+      window.clearTimeout(pageDisplayTimer);
     };
   }, []);
 
@@ -137,7 +144,15 @@ export default function App() {
   if (pageLoadError) {
     return <main className="legacy-load-error" role="alert">{pageLoadError}</main>;
   }
-  if (!page) return <div className="legacy-loading">Loading page…</div>;
+  if (!page) {
+    return (
+      <main className="legacy-loading" role="status" aria-label="Loading WebNex">
+        <span className="legacy-loading-spinner">
+          <img src={orangeLogo} alt="" />
+        </span>
+      </main>
+    );
+  }
 
   const PageComponent = page.default;
   return (
