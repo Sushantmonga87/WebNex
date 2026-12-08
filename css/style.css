@@ -5189,7 +5189,7 @@ Section Title
 ***/
 .marquee-section {
   position: relative;
-  background: #fec63f;
+  background: #e3e3e3;
   padding: 21px 0 20px;
 }
 .marquee-section .inner-container {
@@ -5239,7 +5239,7 @@ Section Title
   font-size: 20px;
   font-weight: 700;
   margin-bottom: 0;
-  color: #18191c;
+  color: #000000;
   text-transform: uppercase;
 }
 
