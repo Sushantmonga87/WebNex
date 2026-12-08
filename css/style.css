@@ -16356,8 +16356,11 @@ Sidebar
   white-space: nowrap;
 }
 
+.sticky-header .sticky-contact-btn:before {
+  background: #fff;
+}
+
 .sticky-header .sticky-contact-btn:hover {
-  background-color: var(--theme-color2);
   color: var(--theme-color-dark);
 }
 

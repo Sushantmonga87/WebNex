@@ -327,7 +327,7 @@ export default function SiteHeader() {
               <i className={"fa fa-bars"}></i>
               {" "}
             </div>
-            <a href={"/contact"} className={"sticky-contact-btn"}>
+            <a href={"/contact"} className={"sticky-contact-btn theme-btn"}>
               {"Contact Us"}
             </a>
             {" "}

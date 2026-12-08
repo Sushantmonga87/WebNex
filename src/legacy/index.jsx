@@ -496,7 +496,7 @@ export default function PageIndex() {
               {" "}
               <h4 className={"title"}>
                 <a href={"/service-details?service=web-application-development"}>
-                  {"Web Application Development"}
+                  {"Web App Development"}
                 </a>
               </h4>
               {" "}
@@ -559,6 +559,9 @@ export default function PageIndex() {
         {" "}
       </div>
       {" "}
+      <div className={"text-center mt-4"}>
+        <a href={"/services"} className={"theme-btn"}>{"View all services"}</a>
+      </div>
     </div>
     {" "}
   </section>
@@ -773,6 +776,9 @@ export default function PageIndex() {
         {" "}
       </div>
       {" "}
+      <div className={"text-center mt-4"}>
+        <a href={"/projects"} className={"theme-btn"}>{"View all projects"}</a>
+      </div>
     </div>
     {" "}
   </section>

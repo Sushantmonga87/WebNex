@@ -380,6 +380,9 @@ export default function PagePageAbout() {
         {" "}
       </div>
       {" "}
+      <div className={"text-center mt-4"}>
+        <a href={"/services"} className={"theme-btn"}>{"View all services"}</a>
+      </div>
     </div>
     {" "}
   </section>

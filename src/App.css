@@ -430,23 +430,33 @@
   visibility: hidden;
 }
 
-.legal-document-title {
+.legacy-page .legal-document-title {
+  position: relative;
+  min-height: 300px;
   margin-top: 158px;
   padding: 80px 0;
-  background-color: #f5f5f5;
+  box-sizing: border-box;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
-.legal-document-title h1 {
+.legacy-page .legal-document-title .auto-container {
+  position: relative;
+  z-index: 1;
+}
+
+.legacy-page .legal-document-title .title {
   margin: 0;
-  color: var(--theme-color-dark);
+  color: #fff;
   font-size: 64px;
   line-height: 1.15;
 }
 
-.legal-document-body {
+.legacy-page .legal-document-body {
   max-width: 960px;
-  padding-top: 64px;
-  padding-bottom: 80px;
+  padding-top: 80px;
+  padding-bottom: 100px;
 }
 
 .legal-document-body section + section {
@@ -464,11 +474,13 @@
 }
 
 @media (max-width: 991.98px) {
-  .legal-document-title {
+  .legacy-page .legal-document-title {
+    min-height: 0;
     margin-top: 0;
+    padding: 60px 0 48px;
   }
 
-  .legal-document-title h1 {
+  .legacy-page .legal-document-title .title {
     font-size: clamp(32px, 8vw, 42px);
   }
 }
@@ -495,12 +507,45 @@
     height: 48px;
   }
 
-  .legal-document-title {
-    padding: 56px 0;
+  .legacy-page .legal-document-title {
+    padding: 56px 0 48px;
   }
 
-  .legal-document-body {
-    padding-top: 40px;
-    padding-bottom: 56px;
+  .legacy-page .legal-document-body {
+    padding-top: 48px;
+    padding-bottom: 64px;
   }
+}
+
+.legacy-page :is(
+  [class*="inner-box"],
+  [class*="content-box"],
+  [class*="image-box"],
+  [class*="card"],
+  [class*="widget"],
+  [class*="sidebar"],
+  [class*="contact-form"],
+  [class*="products-box"],
+  [class*="details-box"],
+  [class*="fact-counter"],
+  [class*="info-box"],
+  .counter-block .inner,
+  .counter-block-two .inner,
+  .accordion-box.style-three .block,
+  .accordion-box.style-four .block,
+  .portfolio-project-image,
+  .service-details-help,
+  .blog-details__img,
+  .blog-details__img img,
+  .project-details__img,
+  .project-details__img img,
+  .team-details__top-img,
+  .team-details__top-img img,
+  .progress-section .image-column .inner-column .image-box .image img,
+  .contact-section-two .map-column .inner-column .goole-iframe iframe,
+  .contact-section-three .map-column .inner-column .goole-iframe iframe,
+  .sidebar__post-list .sidebar__post-image img,
+  .shop-sidebar .post-widget .post .post-thumb img
+) {
+  border-radius: 0 !important;
 }
